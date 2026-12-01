@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explorar | GameZone</title>
+
+    <link rel="stylesheet" href="../style/explorar.css">
+</head>
+
+<body>
+
+    <!-- ============================= -->
+    <!-- HEADER -->
+    <!-- ============================= -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                GameZone
+            </a>
+
+            <nav class="menu">
+                <a href="index.html">Início</a>
+                <a href="explorar.html" class="ativo">Explorar</a>
+                <a href="noticias.html">Notícias</a>
+                <a href="comunidade.html">Comunidade</a>
+            </nav>
+
+            <div class="pesquisa">
+
+                <span>⌕</span>
+
+                <input type="text" id="campoPesquisa" placeholder="Buscar jogos...">
+
+            </div>
+
+            <a href="publicar.html" class="btn-publicar">
+                + Publicar
+            </a>
+
+            <a href="perfil.html" class="perfil">
+                <img src="../assets/peep(2).svg" alt="Foto de perfil">
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ============================= -->
+    <!-- CONTEÚDO PRINCIPAL -->
+    <!-- ============================= -->
+
+    <main>
+
+        <section class="explorar">
+
+            <!-- CONTEÚDO ESQUERDO -->
+
+            <div class="conteudo-principal">
+
+                <!-- TÍTULO -->
+
+                <div class="titulo-pagina">
+
+                    <h1>Explorar</h1>
+
+                    <p>
+                        Descubra jogos, comunidades e assuntos que estão em alta.
+                    </p>
+
+                </div>
+
+
+                <!-- FILTROS -->
+
+                <div class="filtros">
+
+                    <button class="filtro ativo" data-categoria="todos">
+                        Todos
+                    </button>
+
+                    <button class="filtro" data-categoria="acao">
+                        Ação
+                    </button>
+
+                    <button class="filtro" data-categoria="rpg">
+                        RPG
+                    </button>
+
+                    <button class="filtro" data-categoria="aventura">
+                        Aventura
+                    </button>
+
+                    <button class="filtro" data-categoria="competitivo">
+                        Competitivo
+                    </button>
+
+                    <button class="filtro" data-categoria="sandbox">
+                        Sandbox
+                    </button>
+
+                </div>
+
+
+                <!-- JOGOS -->
+
+                <div class="grid-jogos">
+
+                    <!-- GTA VI -->
+
+                    <article class="card-jogo" data-categoria="acao">
+
+                        <div class="capa-jogo gta">
+
+                            <span>GTA VI</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                AÇÃO
+                            </span>
+
+                            <h2>
+                                GTA VI
+                            </h2>
+
+                            <p>
+                                Notícias, discussões e expectativas sobre
+                                um dos jogos mais aguardados.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>12,4 mil publicações</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- HOGWARTS LEGACY -->
+
+                    <article class="card-jogo" data-categoria="rpg">
+
+                        <div class="capa-jogo hogwarts">
+
+                            <span>Hogwarts Legacy</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                RPG
+                            </span>
+
+                            <h2>
+                                Hogwarts Legacy
+                            </h2>
+
+                            <p>
+                                Explore Hogwarts e acompanhe dicas,
+                                descobertas e discussões da comunidade.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>8,2 mil publicações</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- MINECRAFT -->
+
+                    <article class="card-jogo" data-categoria="sandbox">
+
+                        <div class="capa-jogo minecraft">
+
+                            <span>Minecraft</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                SANDBOX
+                            </span>
+
+                            <h2>
+                                Minecraft
+                            </h2>
+
+                            <p>
+                                Construções, sobrevivência, servidores
+                                e criatividade sem limites.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>7,6 mil publicações</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- VALORANT -->
+
+                    <article class="card-jogo" data-categoria="competitivo">
+
+                        <div class="capa-jogo valorant">
+
+                            <span>Valorant</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                COMPETITIVO
+                            </span>
+
+                            <h2>
+                                Valorant
+                            </h2>
+
+                            <p>
+                                Estratégias, agentes, partidas competitivas
+                                e novidades do cenário.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>6,8 mil publicações</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ELDEN RING -->
+
+                    <article class="card-jogo" data-categoria="rpg">
+
+                        <div class="capa-jogo elden">
+
+                            <span>Elden Ring</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                RPG
+                            </span>
+
+                            <h2>
+                                Elden Ring
+                            </h2>
+
+                            <p>
+                                Chefes, builds, exploração e desafios
+                                para os jogadores mais persistentes.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>5,9 mil publicações</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- THE LAST OF US -->
+
+                    <article class="card-jogo" data-categoria="aventura">
+
+                        <div class="capa-jogo last">
+
+                            <span>The Last of Us</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                AVENTURA
+                            </span>
+
+                            <h2>
+                                The Last of Us
+                            </h2>
+
+                            <p>
+                                História, personagens e discussões sobre
+                                uma das franquias mais conhecidas dos games.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>4,7 mil publicações</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- MENSAGEM QUANDO NÃO ENCONTRA -->
+
+                <div class="sem-resultados" id="semResultados">
+
+                    <h2>Nenhum jogo encontrado</h2>
+
+                    <p>
+                        Tente pesquisar outro nome ou escolher outra categoria.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================= -->
+            <!-- BARRA LATERAL -->
+            <!-- ============================= -->
+
+            <aside class="lateral">
+
+
+                <!-- ASSUNTOS EM ALTA -->
+
+                <div class="card-lateral">
+
+                    <h2>Assuntos em alta</h2>
+
+                    <div class="assunto">
+
+                        <span>#1</span>
+
+                        <div>
+                            <strong>GTA VI</strong>
+                            <small>12,4 mil publicações</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="assunto">
+
+                        <span>#2</span>
+
+                        <div>
+                            <strong>Minecraft</strong>
+                            <small>7,6 mil publicações</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="assunto">
+
+                        <span>#3</span>
+
+                        <div>
+                            <strong>Valorant</strong>
+                            <small>6,8 mil publicações</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="assunto">
+
+                        <span>#4</span>
+
+                        <div>
+                            <strong>Elden Ring</strong>
+                            <small>5,9 mil publicações</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COMUNIDADES -->
+
+                <div class="card-lateral">
+
+                    <h2>Comunidades para conhecer</h2>
+
+
+                    <div class="comunidade">
+
+                        <div>
+
+                            <strong>GTA Brasil</strong>
+
+                            <span>
+                                32 mil membros
+                            </span>
+
+                        </div>
+
+                        <button>
+                            Seguir
+                        </button>
+
+                    </div>
+
+
+                    <div class="comunidade">
+
+                        <div>
+
+                            <strong>Mundo RPG</strong>
+
+                            <span>
+                                18 mil membros
+                            </span>
+
+                        </div>
+
+                        <button>
+                            Seguir
+                        </button>
+
+                    </div>
+
+
+                    <div class="comunidade">
+
+                        <div>
+
+                            <strong>Minecraft Brasil</strong>
+
+                            <span>
+                                25 mil membros
+                            </span>
+
+                        </div>
+
+                        <button>
+                            Seguir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <script src="../scripts/explorar.js"></script>
+
+</body>
+
+</html>

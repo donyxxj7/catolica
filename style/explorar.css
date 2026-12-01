@@ -1,0 +1,928 @@
+/* ============================= */
+/* RESET */
+/* ============================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* CONFIGURAÇÕES GERAIS */
+/* ============================= */
+
+body {
+    font-family: Arial, sans-serif;
+
+    background-color: #11111B;
+
+    color: #ECEDF8;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+button,
+input {
+    font-family: inherit;
+}
+
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.header {
+    width: 100%;
+    height: 80px;
+
+    background: linear-gradient(90deg,
+            #17178F,
+            #000F89,
+            #000448);
+
+    border-bottom: 1px solid #0020E1;
+}
+
+
+/* ============================= */
+/* CONTAINER DO HEADER */
+/* ============================= */
+
+.container {
+    width: 1280px;
+    height: 80px;
+
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* ============================= */
+/* LOGO */
+/* ============================= */
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #FFFFFF;
+
+    margin-right: 48px;
+}
+
+
+/* ============================= */
+/* MENU */
+/* ============================= */
+
+.menu {
+    display: flex;
+    align-items: center;
+
+    gap: 32px;
+}
+
+
+.menu a {
+    font-size: 16px;
+
+    color: #D8D9FF;
+
+    transition: 0.2s;
+}
+
+
+.menu a:hover {
+    color: #7C81FF;
+}
+
+
+.menu .ativo {
+    color: #FFFFFF;
+
+    font-weight: bold;
+}
+
+
+/* ============================= */
+/* PESQUISA */
+/* ============================= */
+
+.pesquisa {
+    width: 312px;
+    height: 44px;
+
+    margin-left: 32px;
+
+    background-color: #11111B;
+
+    border: 1px solid #0020E1;
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 16px;
+}
+
+
+.pesquisa span {
+    color: #D8D9FF;
+
+    margin-right: 10px;
+}
+
+
+.pesquisa input {
+    width: 100%;
+
+    background: transparent;
+
+    border: none;
+    outline: none;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+}
+
+
+.pesquisa input::placeholder {
+    color: #ABADFF;
+}
+
+
+/* ============================= */
+/* BOTÃO PUBLICAR */
+/* ============================= */
+
+.btn-publicar {
+    width: 120px;
+    height: 44px;
+
+    margin-left: 24px;
+
+    background-color: #4751FF;
+
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+
+    color: #FFFFFF;
+
+    transition: 0.2s;
+}
+
+
+.btn-publicar:hover {
+    background-color: #7C81FF;
+}
+
+
+/* ============================= */
+/* PERFIL */
+/* ============================= */
+
+.perfil {
+    width: 40px;
+    height: 40px;
+
+    margin-left: 16px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+}
+
+
+.perfil img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* ============================= */
+/* CONTEÚDO PRINCIPAL */
+/* ============================= */
+
+main {
+    width: 100%;
+}
+
+
+.explorar {
+    width: 1280px;
+
+    margin: 0 auto;
+
+    padding-top: 32px;
+    padding-bottom: 64px;
+
+    display: flex;
+
+    gap: 32px;
+}
+
+
+/* ============================= */
+/* LADO ESQUERDO */
+/* ============================= */
+
+.conteudo-principal {
+    width: 850px;
+}
+
+
+/* ============================= */
+/* TÍTULO */
+/* ============================= */
+
+.titulo-pagina {
+    margin-bottom: 24px;
+}
+
+
+.titulo-pagina h1 {
+    font-size: 32px;
+
+    margin-bottom: 8px;
+}
+
+
+.titulo-pagina p {
+    font-size: 16px;
+
+    color: #ABADFF;
+}
+
+
+/* ============================= */
+/* FILTROS */
+/* ============================= */
+
+.filtros {
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 24px;
+
+    flex-wrap: wrap;
+}
+
+
+.filtro {
+    padding: 9px 16px;
+
+    background-color: transparent;
+
+    border: 1px solid #0020E1;
+    border-radius: 20px;
+
+    color: #D8D9FF;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.filtro:hover {
+    background-color: #000F89;
+
+    color: #FFFFFF;
+}
+
+
+.filtro.ativo {
+    background-color: #4751FF;
+
+    border-color: #4751FF;
+
+    color: #FFFFFF;
+}
+
+
+/* ============================= */
+/* GRID DOS JOGOS */
+/* ============================= */
+
+.grid-jogos {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+
+/* ============================= */
+/* CARD DE JOGO */
+/* ============================= */
+
+.card-jogo {
+    background-color: #12121F;
+
+    border: 1px solid #0020E1;
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    transition: 0.2s;
+}
+
+
+.card-jogo:hover {
+    transform: translateY(-3px);
+
+    border-color: #4751FF;
+}
+
+
+/* ============================= */
+/* CAPA DOS JOGOS */
+/* ============================= */
+
+.capa-jogo {
+    width: 100%;
+    height: 180px;
+
+    display: flex;
+    align-items: flex-end;
+
+    padding: 20px;
+}
+
+
+.capa-jogo span {
+    font-size: 26px;
+    font-weight: bold;
+
+    color: #FFFFFF;
+
+    text-shadow: 0 2px 8px #000000;
+}
+
+
+/* GTA */
+
+.gta {
+    background:
+        linear-gradient(135deg,
+            #7A1CAC,
+            #FF4191,
+            #FFB200);
+}
+
+
+/* HOGWARTS */
+
+.hogwarts {
+    background:
+        linear-gradient(135deg,
+            #09203F,
+            #537895);
+}
+
+
+/* MINECRAFT */
+
+.minecraft {
+    background:
+        linear-gradient(135deg,
+            #275D38,
+            #5D8736,
+            #A9C46C);
+}
+
+
+/* VALORANT */
+
+.valorant {
+    background:
+        linear-gradient(135deg,
+            #FD4556,
+            #BD3944,
+            #53212B);
+}
+
+
+/* ELDEN RING */
+
+.elden {
+    background:
+        linear-gradient(135deg,
+            #1A1A1A,
+            #6B5B2D,
+            #C7A94B);
+}
+
+
+/* THE LAST OF US */
+
+.last {
+    background:
+        linear-gradient(135deg,
+            #151515,
+            #304D30,
+            #607274);
+}
+
+
+/* ============================= */
+/* INFORMAÇÕES DO JOGO */
+/* ============================= */
+
+.informacoes-jogo {
+    padding: 20px;
+}
+
+
+.categoria {
+    display: inline-block;
+
+    margin-bottom: 8px;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    color: #7C81FF;
+}
+
+
+.informacoes-jogo h2 {
+    font-size: 21px;
+
+    margin-bottom: 8px;
+}
+
+
+.informacoes-jogo p {
+    min-height: 66px;
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    color: #D8D9FF;
+
+    margin-bottom: 16px;
+}
+
+
+/* ============================= */
+/* ESTATÍSTICAS */
+/* ============================= */
+
+.estatisticas {
+    padding-top: 12px;
+
+    border-top: 1px solid #2A2F57;
+}
+
+
+.estatisticas span {
+    font-size: 13px;
+
+    color: #ABADFF;
+}
+
+
+/* ============================= */
+/* BARRA LATERAL */
+/* ============================= */
+
+.lateral {
+    width: 398px;
+}
+
+
+/* ============================= */
+/* CARDS LATERAIS */
+/* ============================= */
+
+.card-lateral {
+    background-color: #000F89;
+
+    border: 1px solid #0020E1;
+    border-radius: 16px;
+
+    padding: 20px;
+
+    margin-bottom: 24px;
+}
+
+
+.card-lateral h2 {
+    font-size: 20px;
+
+    margin-bottom: 16px;
+}
+
+
+/* ============================= */
+/* ASSUNTOS EM ALTA */
+/* ============================= */
+
+.assunto {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid #0020E1;
+}
+
+
+.assunto:last-child {
+    border-bottom: none;
+}
+
+
+.assunto>span {
+    font-size: 14px;
+    font-weight: bold;
+
+    color: #7C81FF;
+}
+
+
+.assunto div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+
+.assunto strong {
+    font-size: 15px;
+}
+
+
+.assunto small {
+    font-size: 13px;
+
+    color: #ABADFF;
+}
+
+
+/* ============================= */
+/* COMUNIDADES */
+/* ============================= */
+
+.comunidade {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid #0020E1;
+}
+
+
+.comunidade:last-child {
+    border-bottom: none;
+}
+
+
+.comunidade div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+
+.comunidade strong {
+    font-size: 15px;
+}
+
+
+.comunidade span {
+    font-size: 13px;
+
+    color: #ABADFF;
+}
+
+
+.comunidade button {
+    padding: 7px 12px;
+
+    background-color: transparent;
+
+    border: 1px solid #4751FF;
+    border-radius: 8px;
+
+    color: #FFFFFF;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.comunidade button:hover {
+    background-color: #4751FF;
+}
+
+
+/* Botão depois de seguir */
+
+.comunidade button.seguindo {
+    background-color: #4751FF;
+}
+
+
+/* ============================= */
+/* SEM RESULTADOS */
+/* ============================= */
+
+.sem-resultados {
+    display: none;
+
+    width: 100%;
+
+    margin-top: 30px;
+
+    padding: 40px 20px;
+
+    text-align: center;
+
+    border: 1px solid #2A2F57;
+    border-radius: 16px;
+}
+
+
+.sem-resultados h2 {
+    font-size: 22px;
+
+    margin-bottom: 8px;
+}
+
+
+.sem-resultados p {
+    font-size: 14px;
+
+    color: #ABADFF;
+}
+
+
+/* ============================= */
+/* RESPONSIVIDADE */
+/* TABLETS E CELULARES */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    .header {
+        height: auto;
+    }
+
+
+    .container {
+        width: 100%;
+        height: auto;
+
+        padding: 16px;
+
+        display: flex;
+        flex-wrap: wrap;
+
+        gap: 16px;
+    }
+
+
+    .logo {
+        margin-right: auto;
+
+        font-size: 24px;
+    }
+
+
+    .btn-publicar {
+        width: 105px;
+        height: 40px;
+
+        margin-left: 0;
+
+        font-size: 14px;
+    }
+
+
+    .perfil {
+        width: 38px;
+        height: 38px;
+
+        margin-left: 0;
+    }
+
+
+    /* PESQUISA */
+
+    .pesquisa {
+        width: 100%;
+        height: 42px;
+
+        margin-left: 0;
+
+        order: 3;
+    }
+
+
+    /* MENU */
+
+    .menu {
+        width: 100%;
+
+        order: 4;
+
+        display: flex;
+
+        gap: 20px;
+
+        overflow-x: auto;
+
+        padding-bottom: 6px;
+    }
+
+
+    .menu a {
+        white-space: nowrap;
+    }
+
+
+    /* CONTEÚDO */
+
+    .explorar {
+        width: 100%;
+
+        padding: 24px 16px 50px;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 24px;
+    }
+
+
+    .conteudo-principal {
+        width: 100%;
+    }
+
+
+    .titulo-pagina h1 {
+        font-size: 28px;
+    }
+
+
+    .titulo-pagina p {
+        font-size: 14px;
+    }
+
+
+    /* GRID */
+
+    .grid-jogos {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 14px;
+    }
+
+
+    .capa-jogo {
+        height: 150px;
+    }
+
+
+    .capa-jogo span {
+        font-size: 21px;
+    }
+
+
+    .informacoes-jogo {
+        padding: 16px;
+    }
+
+
+    .informacoes-jogo h2 {
+        font-size: 18px;
+    }
+
+
+    .informacoes-jogo p {
+        min-height: auto;
+
+        font-size: 13px;
+    }
+
+
+    /* LATERAL */
+
+    .lateral {
+        width: 100%;
+    }
+
+
+    .card-lateral {
+        width: 100%;
+    }
+
+}
+
+
+/* ============================= */
+/* CELULARES PEQUENOS */
+/* ============================= */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+
+    .btn-publicar {
+        width: 95px;
+        height: 38px;
+
+        font-size: 13px;
+    }
+
+
+    .perfil {
+        width: 36px;
+        height: 36px;
+    }
+
+
+    .menu {
+        gap: 16px;
+    }
+
+
+    .menu a {
+        font-size: 14px;
+    }
+
+
+    .titulo-pagina h1 {
+        font-size: 26px;
+    }
+
+
+    /* UM CARD POR LINHA */
+
+    .grid-jogos {
+        grid-template-columns: 1fr;
+    }
+
+
+    .capa-jogo {
+        height: 170px;
+    }
+
+
+    .filtros {
+        gap: 8px;
+    }
+
+
+    .filtro {
+        padding: 8px 12px;
+
+        font-size: 12px;
+    }
+
+
+    .card-lateral {
+        padding: 16px;
+    }
+
+
+    .card-lateral h2 {
+        font-size: 18px;
+    }
+
+}

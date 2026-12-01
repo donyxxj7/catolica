@@ -1,159 +1,677 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perfil - GameZone</title>
-    <link rel="stylesheet" href="../style/perfil.css">
-</head>
-<body>
 
-    <!-- Mesmo cabeçalho da página inicial: foto leva ao perfil -->
+    <title>Notícias - GameZone</title>
+
+    <link rel="stylesheet" href="../style/noticia-gta.css">
+</head>
+
+<body class="pagina-noticia">
+
+    <!-- ============================= -->
+    <!-- HEADER -->
+    <!-- ============================= -->
+
     <header class="header">
+
         <div class="container">
-            <a href="index.html" class="logo">GameZone</a>
-            <nav class="menu">
-                <a href="index.html">Início</a>
-                <a href="explorar.html">Explorar</a>
-                <a href="noticias.html">Notícias</a>
-                <a href="guias.html">Guias</a>
-                <a href="comunidade.html">Comunidade</a>
-            </nav>
-            <div class="pesquisa">
-                <span>⌕</span>
-                <input type="text" placeholder="Buscar jogos, notícias...">
-            </div>
-            <a href="publicar.html" class="btn-publicar">+ Publicar</a>
-            <a href="perfil.html" class="perfil" title="Abrir perfil">
-                <img src="assets/avatar.jpg" alt="Foto de perfil">
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                GameZone
             </a>
+
+            <!-- Menu -->
+            <nav class="menu">
+
+                <a href="index.html">
+                    Início
+                </a>
+
+                <a href="explorar.html">
+                    Explorar
+                </a>
+
+                <a href="noticias.html" class="ativo">
+                    Notícias
+                </a>
+
+                <a href="comunidade.html">
+                    Comunidade
+                </a>
+
+            </nav>
+
+
+            <!-- Pesquisa -->
+            <div class="pesquisa">
+
+                <span>⌕</span>
+
+                <input type="text" placeholder="Buscar jogos, notícias...">
+
+            </div>
+
+
+            <!-- Publicar -->
+            <a href="publicar.html" class="btn-publicar">
+                + Publicar
+            </a>
+
+
+            <!-- Perfil -->
+            <a href="perfil.html" class="perfil">
+
+                <img src="../assets/peep(2).svg" alt="Foto de perfil">
+
+            </a>
+
         </div>
+
     </header>
 
-    <main class="perfil-pagina">
-        <!-- CARTAO PRINCIPAL DO PERFIL -->
-        <section class="perfil-card">
-            <div class="perfil-capa"></div>
-            <div class="perfil-foto-grande"></div>
 
-            <div class="perfil-informacoes">
-                <h1>Silvano da Silva</h1>
-                <p class="perfil-usuario">@silvano.silva</p>
-                <p class="perfil-biografia">Maior viciado no mundo dos games.</p>
-            </div>
+    <!-- ============================= -->
+    <!-- CONTEÚDO PRINCIPAL -->
+    <!-- ============================= -->
 
-            <button type="button" class="botao-editar">Editar perfil</button>
+    <main class="noticia-pagina">
 
-            <div class="perfil-numeros">
-                <div><strong>12</strong> <span>Publicações</span></div>
-                <div><strong>666</strong> <span>Seguidores</span></div>
-                <div><strong>225</strong> <span>Seguindo</span></div>
-            </div>
-        </section>
 
-        <!-- COLUNA DE PUBLICACOES E COLUNA LATERAL -->
-        <div class="perfil-colunas">
-            <section class="perfil-publicacoes" id="publicacoes">
-                <div class="perfil-abas">
-                    <span class="aba-ativa">Publicações</span>
-                    <span>Comentários</span>
-                    <span>Salvos</span>
+        <!-- Voltar -->
+        <a href="noticias.html" class="voltar-noticias">
+            ← Voltar para Notícias
+        </a>
+
+
+        <div class="noticia-layout">
+
+
+            <!-- ============================= -->
+            <!-- COLUNA PRINCIPAL -->
+            <!-- ============================= -->
+
+            <article class="noticia-conteudo">
+
+
+                <!-- Categorias -->
+                <div class="noticia-categorias">
+
+                    <span class="noticia-destaque">
+                        BREAKING
+                    </span>
+
+                    <span>OFICIAL</span>
+
+                    <span>RUMOR</span>
+
+                    <span>VAZAMENTO</span>
+
+                    <span>DICA/OPINIÃO</span>
+
                 </div>
 
-                <div class="perfil-titulos">
-                    <h2>Publicações recentes</h2>
-                    <span>Conteúdos publicados por você</span>
+
+                <!-- Título -->
+                <h1>
+                    GTA VI pode esconder mais do que parece
+                </h1>
+
+
+                <!-- Informações -->
+                <p class="noticia-informacoes">
+                    Rockstar Games · 12 min de leitura
+                </p>
+
+
+                <!-- Imagem -->
+                <img src="../assets/news-gta.jpg" alt="Ilustração da notícia de GTA VI" class="noticia-imagem">
+
+
+                <!-- ============================= -->
+                <!-- AUTOR -->
+                <!-- ============================= -->
+
+                <div class="noticia-autor">
+
+                    <div class="noticia-avatar">
+                        GZ
+                    </div>
+
+                    <div class="noticia-autor-texto">
+
+                        <strong>
+                            GameZone Redação
+                        </strong>
+
+                        <span>
+                            Publicado hoje às 19:24
+                        </span>
+
+                    </div>
+
+                    <button type="button" class="noticia-seguir">
+                        Seguir
+                    </button>
+
                 </div>
 
-                <!-- PUBLICACAO 1 -->
-                <article class="perfil-post">
-                    <div class="perfil-post-cabecalho">
-                        <span class="perfil-foto-pequena"></span>
-                        <div>
-                            <strong>Silvano da Silva</strong>
-                            <p>@silvano.silva • 2h</p>
-                        </div>
-                    </div>
-                    <p class="perfil-post-texto">
-                        GTA VI continua sendo um dos jogos que mais acompanho. As últimas informações
-                        deixaram a comunidade ainda mais curiosa.
-                    </p>
-                    <p class="perfil-post-rodape">GRANDES LANÇAMENTOS &nbsp; • &nbsp; 18 curtidas &nbsp; • &nbsp; 6 comentários</p>
-                    <div class="perfil-post-imagem imagem-gta" title="Imagem de GTA VI"></div>
-                </article>
 
-                <!-- PUBLICACAO 2 -->
-                <article class="perfil-post">
-                    <div class="perfil-post-cabecalho">
-                        <span class="perfil-foto-pequena"></span>
-                        <div>
-                            <strong>Silvano da Silva</strong>
-                            <p>@silvano.silva • ontem</p>
-                        </div>
-                    </div>
-                    <p class="perfil-post-texto">
-                        Separei algumas dicas para quem está começando em Hogwarts Legacy e quer
-                        evoluir sem perder tempo nas primeiras horas.
-                    </p>
-                    <p class="perfil-post-rodape">GUIAS &nbsp; • &nbsp; 54 curtidas &nbsp; • &nbsp; 12 comentários</p>
-                    <div class="perfil-post-imagem imagem-hogwarts" title="Imagem de Hogwarts Legacy"></div>
-                </article>
+                <!-- ============================= -->
+                <!-- TEXTO DA NOTÍCIA -->
+                <!-- ============================= -->
 
-                <!-- PUBLICACAO 3 -->
-                <article class="perfil-post">
-                    <div class="perfil-post-cabecalho">
-                        <span class="perfil-foto-pequena"></span>
-                        <div>
-                            <strong>Silvano da Silva</strong>
-                            <p>@silvano.silva • ontem</p>
-                        </div>
-                    </div>
-                    <p class="perfil-post-texto">
-                        Qual foi o lançamento que mais surpreendeu vocês este ano? Quero montar uma
-                        lista com as recomendações da comunidade.
-                    </p>
-                    <p class="perfil-post-rodape">COMUNIDADE &nbsp; • &nbsp; 150 curtidas &nbsp; • &nbsp; 123 comentários</p>
-                    <div class="perfil-post-imagem imagem-comunidade" title="Imagem da comunidade gamer"></div>
-                </article>
-            </section>
+                <div class="noticia-texto">
 
-            <!-- CARDS DO LADO DIREITO -->
-            <aside class="perfil-lateral">
-                <section class="perfil-card-lateral">
-                    <h2>Sobre</h2>
-                    <p>Jogador e estudante. Acompanho lançamentos, notícias e compartilho dicas sobre os jogos que estou jogando.</p>
-                    <div class="perfil-sobre-dados">
-                        <span>Joinville, SC</span>
-                        <span>No GameZone desde 2026</span>
+                    <p>
+                        Ninguém esperava por essa. Novas informações
+                        reacenderam as especulações sobre GTA VI.
+                        A comunidade encontrou detalhes que podem indicar
+                        mudanças importantes no mundo aberto, nos NPCs e
+                        na forma como os acontecimentos continuam mesmo
+                        longe do jogador.
+                    </p>
+
+
+                    <!-- Citação -->
+
+                    <div class="noticia-citacao">
+
+                        <p>
+                            "Se confirmado, pode ser uma das maiores
+                            evoluções da série."
+                        </p>
+
                     </div>
+
+
+                    <p>
+                        Entre os pontos levantados, destaca-se um sistema
+                        de rotina mais elaborado para personagens
+                        secundários, capaz de reagir a decisões tomadas
+                        em missões anteriores.
+
+                        Fãs apontam que isso se conecta a rumores antigos
+                        sobre um mapa vivo, onde o tempo e os eventos
+                        seguem avançando independente da presença do
+                        jogador.
+                    </p>
+
+
+                    <h2>
+                        O que se sabe até agora
+                    </h2>
+
+
+                    <p>
+                        A Rockstar ainda não confirmou oficialmente nenhum
+                        dos detalhes citados pela comunidade.
+
+                        Ainda assim, o histórico da desenvolvedora com
+                        GTA V e Red Dead Redemption 2 alimenta a expectativa
+                        de que o próximo título eleve ainda mais o padrão
+                        de simulação de mundo aberto.
+                    </p>
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- AÇÕES DA NOTÍCIA -->
+                <!-- ============================= -->
+
+                <div class="noticia-acoes">
+
+                    <span>
+                        ♡ 1,8 mil
+                    </span>
+
+                    <span>
+                        💬 326
+                    </span>
+
+                    <button type="button" class="botao-compartilhar">
+                        Compartilhar
+                    </button>
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- COMENTÁRIOS -->
+                <!-- ============================= -->
+
+                <section class="noticia-comentarios">
+
+                    <h2>
+                        Comentários
+                        <span>(326)</span>
+                    </h2>
+
+
+                    <!-- Formulário -->
+
+                    <div class="comentario-formulario">
+
+                        <div class="comentario-avatar avatar-eu">
+                            EU
+                        </div>
+
+
+                        <div class="comentario-campo">
+
+                            <textarea placeholder="Deixe seu comentário sobre essa notícia..."></textarea>
+
+                            <button type="button" class="botao-comentar">
+                                Comentar →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Comentário 1 -->
+
+                    <div class="comentario">
+
+                        <div class="comentario-avatar avatar-jo">
+                            JO
+                        </div>
+
+
+                        <div class="comentario-conteudo">
+
+                            <p class="comentario-dados">
+
+                                <strong>
+                                    Joaoplay227
+                                </strong>
+
+                                <span>
+                                    ♥ 1,8 mil · Publicado hoje às 19:19
+                                </span>
+
+                            </p>
+
+
+                            <p>
+                                Esse jogo tem tudo para ser o melhor da década,
+                                só espero que não exagerem no realismo extremo.
+                            </p>
+
+
+                            <p class="comentario-links">
+
+                                Responder
+
+                                <a href="#comentarios">
+                                    Ver mais 50 respostas
+                                </a>
+
+                            </p>
+
+                        </div>
+
+
+                        <button type="button" class="comentario-seguir">
+                            Seguir
+                        </button>
+
+                    </div>
+
+
+                    <!-- Comentário 2 -->
+
+                    <div class="comentario">
+
+                        <div class="comentario-avatar avatar-ca">
+                            CA
+                        </div>
+
+
+                        <div class="comentario-conteudo">
+
+                            <p class="comentario-dados">
+
+                                <strong>
+                                    Carlinhos.maia777
+                                </strong>
+
+                                <span>
+                                    ♥ 5 · Publicado hoje às 20:35
+                                </span>
+
+                            </p>
+
+
+                            <p>
+                                Isso vai ser simplesmente incrível!!!
+                            </p>
+
+
+                            <p class="comentario-links">
+                                Responder
+                            </p>
+
+                        </div>
+
+
+                        <button type="button" class="comentario-seguir">
+                            Seguir
+                        </button>
+
+                    </div>
+
+
+                    <!-- Comentário 3 -->
+
+                    <div class="comentario">
+
+                        <div class="comentario-avatar avatar-lu">
+                            LU
+                        </div>
+
+
+                        <div class="comentario-conteudo">
+
+                            <p class="comentario-dados">
+
+                                <strong>
+                                    Lucazsx.silva
+                                </strong>
+
+                                <span>
+                                    ♥ 100 · Publicado hoje às 20:14
+                                </span>
+
+                            </p>
+
+
+                            <p>
+                                Esse lançamento está sendo aguardado há tanto
+                                tempo, a Rockstar podia lançar um trailer
+                                oficial de gameplay logo.
+                            </p>
+
+
+                            <p class="comentario-links">
+
+                                Responder
+
+                                <a href="#comentarios">
+                                    Ver mais 2 respostas
+                                </a>
+
+                            </p>
+
+                        </div>
+
+
+                        <button type="button" class="comentario-seguir">
+                            Seguir
+                        </button>
+
+                    </div>
+
+
+                    <!-- Comentário 4 -->
+
+                    <div class="comentario" id="comentarios">
+
+                        <div class="comentario-avatar avatar-al">
+                            AL
+                        </div>
+
+
+                        <div class="comentario-conteudo">
+
+                            <p class="comentario-dados">
+
+                                <strong>
+                                    Albuquerque_th11
+                                </strong>
+
+                                <span>
+                                    ♥ 1 mil · Publicado hoje às 23:46
+                                </span>
+
+                            </p>
+
+
+                            <p>
+                                A cada novidade minha expectativa aumenta mais.
+                                Vice City está linda e parece que a Rockstar
+                                caprichou demais nos detalhes.
+                            </p>
+
+
+                            <p class="comentario-links">
+
+                                Responder
+
+                                <a href="#comentarios">
+                                    Ver mais 10 respostas
+                                </a>
+
+                            </p>
+
+                        </div>
+
+
+                        <button type="button" class="comentario-seguir">
+                            Seguir
+                        </button>
+
+                    </div>
+
+
+                    <!-- Mais comentários -->
+
+                    <button type="button" class="carregar-comentarios">
+                        Carregar mais comentários
+                    </button>
+
                 </section>
 
-                <section class="perfil-card-lateral jogos-favoritos">
-                    <h2>Jogos Favoritos</h2>
-                    <div class="perfil-jogo">
-                        <div class="foto-jogo foto-gta"></div>
-                        <div>
-                            <strong>GTA VI</strong>
-                            <span>Grandes lançamentos</span>
-                        </div>
-                    </div>
-                    <div class="perfil-jogo">
-                        <div class="foto-jogo foto-hogwarts"></div>
-                        <div>
-                            <strong>Hogwarts Legacy</strong>
-                            <span>RPG</span>
-                        </div>
-                    </div>
-                </section>
+            </article>
 
-                <section class="perfil-card-lateral perfil-atividades">
-                    <h2>Atividades</h2>
-                    <div><span>Curtidas</span><strong>126</strong></div>
-                    <div><span>Comentários</span><strong>48</strong></div>
-                    <div><span>Itens salvos</span><strong>17</strong></div>
-                </section>
+
+            <!-- ============================= -->
+            <!-- BARRA LATERAL -->
+            <!-- ============================= -->
+
+            <aside class="noticia-lateral">
+
+
+                <!-- Notícias relacionadas -->
+
+                <div class="noticia-card-lateral">
+
+                    <h2>
+                        Notícias relacionadas
+                    </h2>
+
+
+                    <div class="noticia-relacionada">
+
+                        <div class="relacionada-imagem">
+                            AC
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Assassin's Creed Red ganha novos detalhes
+                            </strong>
+
+                            <span>
+                                2h atrás · 128 comentários
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="noticia-relacionada">
+
+                        <div class="relacionada-imagem">
+                            HL
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Hogwarts Legacy 2 já está em desenvolvimento
+                            </strong>
+
+                            <span>
+                                5h atrás · 342 comentários
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="noticia-relacionada">
+
+                        <div class="relacionada-imagem">
+                            TW
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                The Witcher 4 entra em produção total
+                            </strong>
+
+                            <span>
+                                4h atrás · 112 comentários
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- TÓPICOS EM ALTA -->
+                <!-- ============================= -->
+
+                <div class="noticia-card-lateral">
+
+                    <h2>
+                        Tópicos em alta
+                    </h2>
+
+
+                    <div class="topico">
+
+                        <span>1</span>
+
+                        <strong>
+                            GTA VI
+                        </strong>
+
+                        <b>
+                            +230%
+                        </b>
+
+                    </div>
+
+
+                    <div class="topico">
+
+                        <span>2</span>
+
+                        <strong>
+                            Assassin's Creed
+                        </strong>
+
+                        <b>
+                            +120%
+                        </b>
+
+                    </div>
+
+
+                    <div class="topico">
+
+                        <span>3</span>
+
+                        <strong>
+                            Hogwarts Legacy
+                        </strong>
+
+                        <b>
+                            +95%
+                        </b>
+
+                    </div>
+
+
+                    <div class="topico">
+
+                        <span>4</span>
+
+                        <strong>
+                            Forza Motorsport
+                        </strong>
+
+                        <b>
+                            +80%
+                        </b>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- REDAÇÃO -->
+                <!-- ============================= -->
+
+                <div class="noticia-card-lateral noticia-card-redacao">
+
+                    <div class="noticia-avatar">
+                        GZ
+                    </div>
+
+                    <h2>
+                        GameZone Redação
+                    </h2>
+
+                    <p>
+                        42 mil seguidores · 1,2 mil matérias
+                    </p>
+
+                    <button type="button" class="noticia-seguir">
+                        Seguir
+                    </button>
+
+                </div>
+
             </aside>
+
         </div>
+
     </main>
+
+
+    <!-- ============================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ============================= -->
+
+    <script src="../scripts/script.js"></script>
+
 </body>
+
 </html>
