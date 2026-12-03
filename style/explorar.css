@@ -932,3 +932,50 @@ button.assunto { background:transparent; border:0; width:100%; }
 .painel input { margin:1rem 0; padding:.7rem; border:1px solid #565673; background:#181826; color:white; border-radius:8px; }
 .painel details { margin-top:1rem; } .painel summary { cursor:pointer;color:#bec1ff; }
 .painel details p { margin-top:.8rem; }
+
+
+/* ==================================================== */
+/* AJUSTES RESPONSIVOS - GAMEZONE / EXPLORAR            */
+/* Corrige larguras de tablets sem mudar o desktop      */
+/* ==================================================== */
+
+@media (min-width: 769px) and (max-width: 1320px) {
+    .header, .container { height: auto; min-height: 80px; }
+    .container {
+        width: calc(100% - 32px);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+        padding: 12px 0;
+    }
+    .logo { margin-right: auto; }
+    .menu { gap: 18px; flex-wrap: wrap; }
+    .pesquisa {
+        width: auto;
+        min-width: 150px;
+        flex: 1 1 180px;
+        margin-left: 0;
+    }
+    .btn-publicar { margin-left: 0; flex-shrink: 0; }
+    .perfil { margin-left: 0; flex-shrink: 0; }
+
+    .explorar { width: calc(100% - 32px); gap: 24px; }
+    .conteudo-principal { width: auto; flex: 1 1 0; min-width: 0; }
+    .lateral { width: 290px; flex: 0 0 290px; min-width: 0; }
+    .grid-jogos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+    .conteudo-principal { min-width: 0; }
+    .grid-jogos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card-jogo { min-width: 0; }
+    .informacoes-jogo h2 { overflow-wrap: break-word; }
+    .painel { max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+    .grid-jogos { grid-template-columns: 1fr; }
+    .menu { justify-content: flex-start; }
+    .painel .capa-jogo h2 { font-size: 26px; }
+}
