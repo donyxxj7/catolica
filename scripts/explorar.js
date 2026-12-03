@@ -1,4 +1,23 @@
-/* ============================= */
+const chaveSeguidos = "gamezone.paginasSeguidas";
+
+let seguidosTemporarios = new Set();
+function fontesSeguidas() {
+  try {
+    const paginas = JSON.parse(localStorage.getItem(chaveSeguidos));
+    return new Set(Array.isArray(paginas) ? paginas : []);
+  } catch {
+    return seguidosTemporarios;
+  }
+}
+
+function alternarFonte(id) {
+  const paginas = fontesSeguidas();
+  if (paginas.has(id)) paginas.delete(id);
+  else paginas.add(id);
+  seguidosTemporarios = paginas;
+  try { localStorage.setItem(chaveSeguidos, JSON.stringify([...paginas])); } catch { /* Prévia com armazenamento restrito. */ }
+}
+
 /* ELEMENTOS DA PÁGINA */
 /* ============================= */
 
@@ -114,26 +133,46 @@ botoesFiltro.forEach(function (botao) {
   });
 });
 
-/* ============================= */
-/* BOTÕES SEGUIR */
-/* ============================= */
+const botoesSeguir = document.querySelectorAll("[data-fonte]");
+function atualizarSeguidos() {
+  const fontes = fontesSeguidas();
+  for (const botao of botoesSeguir) {
+    const seguindo = fontes.has(botao.dataset.fonte);
+    botao.textContent = seguindo ? "Seguindo" : "Seguir";
+    botao.classList.toggle("seguindo", seguindo);
+    botao.setAttribute("aria-pressed", seguindo);
+  }
+}
+for (const botao of botoesSeguir) {
+  botao.addEventListener("click", () => {
+    alternarFonte(botao.dataset.fonte);
+    atualizarSeguidos();
+  });
+}
+window.addEventListener("pageshow", atualizarSeguidos);
+window.addEventListener("storage", atualizarSeguidos);
+atualizarSeguidos();
 
-const botoesSeguir = document.querySelectorAll(".comunidade button");
-
-botoesSeguir.forEach(function (botao) {
-  botao.addEventListener("click", function () {
-    /*
-            Verifica o texto atual do botão.
-            */
-
-    if (botao.innerText === "Seguir") {
-      botao.innerText = "Seguindo";
-
-      botao.classList.add("seguindo");
-    } else {
-      botao.innerText = "Seguir";
-
-      botao.classList.remove("seguindo");
+for (const painel of document.querySelectorAll(".painel")) {
+  const busca = painel.querySelector("input");
+  function filtrarNoticias() {
+    const termo = busca.value.trim().toLocaleLowerCase("pt-BR");
+    const fontes = fontesSeguidas();
+    let total = 0;
+    for (const artigo of painel.querySelectorAll("article")) {
+      artigo.hidden = fontes.has(artigo.dataset.publicante) || !artigo.textContent.toLocaleLowerCase("pt-BR").includes(termo);
+      if (!artigo.hidden) total++;
+    }
+    painel.querySelector(".mensagem").textContent = total ? "" : termo ? "Nenhuma notícia encontrada neste jogo." : "Você já segue as páginas que publicaram sobre este jogo.";
+  }
+  painel.addEventListener("beforetoggle", evento => {
+    if (evento.newState === "open") {
+      busca.value = "";
+      filtrarNoticias();
     }
   });
-});
+  busca.addEventListener("input", filtrarNoticias);
+  window.addEventListener("storage", filtrarNoticias);
+}
+const inicial = new URLSearchParams(location.search).get("jogo");
+if (inicial) document.getElementById("jogo-" + inicial)?.showPopover();

@@ -382,65 +382,42 @@ main {
 /* GTA */
 
 .gta {
-    background:
-        linear-gradient(135deg,
-            #7A1CAC,
-            #FF4191,
-            #FFB200);
+    background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/gta-vi.webp") center center / cover;
 }
 
 
 /* HOGWARTS */
 
 .hogwarts {
-    background:
-        linear-gradient(135deg,
-            #09203F,
-            #537895);
+    background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/hogwarts-legacy.webp") center center / cover;
 }
 
 
 /* MINECRAFT */
 
 .minecraft {
-    background:
-        linear-gradient(135deg,
-            #275D38,
-            #5D8736,
-            #A9C46C);
+    background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/minecraft.webp") center center / cover;
 }
 
 
 /* VALORANT */
 
 .valorant {
-    background:
-        linear-gradient(135deg,
-            #FD4556,
-            #BD3944,
-            #53212B);
+    background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/valorant.webp") center center / cover;
 }
 
 
 /* ELDEN RING */
 
 .elden {
-    background:
-        linear-gradient(135deg,
-            #1A1A1A,
-            #6B5B2D,
-            #C7A94B);
+    background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/elden-ring.webp") center center / cover;
 }
 
 
 /* THE LAST OF US */
 
 .last {
-    background:
-        linear-gradient(135deg,
-            #151515,
-            #304D30,
-            #607274);
+    background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/the-last-of-us.webp") center center / cover;
 }
 
 
@@ -926,3 +903,32 @@ main {
     }
 
 }
+.card-jogo, .assunto { color: inherit; text-decoration: none; }
+.card-jogo { display: block; }
+.card-jogo:focus-visible, .assunto:focus-visible { outline: 3px solid #adb2ff; outline-offset: 3px; }
+.pagina-jogo { width: min(900px, 92%); margin: 26px auto 64px; }
+.voltar-jogos, .noticias-jogo a { color: #bcbfff; }
+.pagina-jogo .capa-jogo { margin: 20px 0 28px; border-radius: 16px; }
+.pagina-jogo h2 { font-size: 1.25rem; margin-bottom: 16px; }
+.noticias-jogo { display: grid; gap: 14px; }
+.noticias-jogo article { padding: 22px; background: #171725; border: 1px solid #373756; border-radius: 14px; }
+.noticias-jogo small { color: #bbbdff; }
+.noticias-jogo h3 { margin: 8px 0; }
+.noticias-jogo p, #mensagem { line-height: 1.55; color: #d4d4e4; }
+.noticias-jogo a { display: inline-block; margin-top: 12px; }
+
+.card-jogo .capa-jogo.gta { background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/gta-vi.webp") center center / cover; }
+.card-jogo .capa-jogo.hogwarts { background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/hogwarts-legacy.webp") center center / cover; }
+.card-jogo .capa-jogo.minecraft { background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/minecraft.webp") center center / cover; }
+.card-jogo .capa-jogo.valorant { background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/valorant.webp") center center / cover; }
+.card-jogo .capa-jogo.elden { background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/elden-ring.webp") center center / cover; }
+.card-jogo .capa-jogo.last { background: linear-gradient(0deg, rgba(8,8,18,.74), transparent 52%), url("../assets/the-last-of-us.webp") center center / cover; }
+
+.card-jogo, .assunto { font:inherit; text-align:left; cursor:pointer; }
+button.assunto { background:transparent; border:0; width:100%; }
+.painel { position:fixed; position-anchor:auto; inset:0; width:100%; height:100%; max-width:none; max-height:none; margin:0; border:0; background:#11111b; color:#ecedf8; overflow:auto; }
+.painel .voltar-jogos { background:transparent; font:inherit; border:0; cursor:pointer; padding:.6rem 0; }
+.painel .capa-jogo h2 { font-size:2rem; }
+.painel input { margin:1rem 0; padding:.7rem; border:1px solid #565673; background:#181826; color:white; border-radius:8px; }
+.painel details { margin-top:1rem; } .painel summary { cursor:pointer;color:#bec1ff; }
+.painel details p { margin-top:.8rem; }
