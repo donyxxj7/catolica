@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone | Comunidades</title>
+
+    <!-- Estilos globais -->
+    <link rel="stylesheet" href="/catolica/style/style.css">
+
+    <!-- Estilos específicos da página -->
+    <link rel="stylesheet" href="/catolica/style/comunidades.css">
+
+    <script src="/catolica/scripts/comunidades.js" defer></script>
+</head>
+<body>
+
+    <!-- Cabeçalho padrão do GameZone -->
+    <header class="header">
+        <div class="container">
+
+            <div class="logo">
+                GameZone
+            </div>
+
+            <nav class="menu">
+                <a href="/catolica/pages/index.html">Início</a>
+                <a href="/catolica/pages/explorar.html">Explorar</a>
+                <a href="/catolica/pages/noticias.html">Notícias</a>
+                <a href="/catolica/pages/comunidades.html" class="ativo">Comunidade</a>
+            </nav>
+
+            <div class="pesquisa">
+                <span>⌕</span>
+                <input type="text" placeholder="Pesquisar...">
+            </div>
+
+            <button class="btn-publicar">Publicar</button>
+
+            <div class="perfil">
+                <img src="../assets/peep(2).svg" alt="Perfil do usuário">
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="inicio">
+
+        <section class="conteudo-principal">
+
+            <!-- Título da página -->
+            <div class="titulo-pagina">
+                <h1>Comunidades</h1>
+                <p>Encontre jogadores, compartilhe experiências e participe de comunidades.</p>
+            </div>
+
+            <!-- Área de busca e filtros -->
+            <div class="controles-comunidades">
+
+                <div class="campo-busca-comunidades">
+                    <span>⌕</span>
+                    <input
+                        type="text"
+                        id="pesquisa-comunidades"
+                        placeholder="Buscar comunidades..."
+                    >
+                </div>
+
+                <div class="filtros-comunidades">
+                    <button class="filtro ativo" data-filtro="todas">
+                        Todas
+                    </button>
+
+                    <button class="filtro" data-filtro="populares">
+                        Mais populares
+                    </button>
+
+                    <button class="filtro" data-filtro="recentes">
+                        Recentes
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Lista de comunidades -->
+            <div class="lista-comunidades" id="lista-comunidades">
+
+                <!-- Comunidade 1 -->
+                <article
+                    class="card-comunidade"
+                    data-membros="32000"
+                    data-recente="5"
+                >
+                    <div class="capa-comunidade capa-gta">
+                        <span>GTA</span>
+                    </div>
+
+                    <div class="informacoes-comunidade">
+
+                        <div class="icone-comunidade icone-gta">
+                            🚗
+                        </div>
+
+                        <div class="dados-comunidade">
+                            <h2>GTA Brasil</h2>
+                            <span class="nome-comunidade">@gtabrasil</span>
+                        </div>
+
+                        <button class="btn-seguir">
+                            Seguir
+                        </button>
+
+                    </div>
+
+                    <p class="descricao-comunidade">
+                        Tudo sobre Grand Theft Auto. Compartilhe novidades,
+                        mods, dicas, curiosidades e experiências com outros jogadores.
+                    </p>
+
+                    <div class="estatisticas-comunidade">
+                        <span><strong>32 mil</strong> membros</span>
+                        <span><strong>1.2 mil</strong> publicações</span>
+                    </div>
+                </article>
+
+                <!-- Comunidade 2 -->
+                <article
+                    class="card-comunidade"
+                    data-membros="18000"
+                    data-recente="2"
+                >
+                    <div class="capa-comunidade capa-rpg">
+                        <span>RPG</span>
+                    </div>
+
+                    <div class="informacoes-comunidade">
+
+                        <div class="icone-comunidade icone-rpg">
+                            ⚔️
+                        </div>
+
+                        <div class="dados-comunidade">
+                            <h2>Mundo RPG</h2>
+                            <span class="nome-comunidade">@mundorpg</span>
+                        </div>
+
+                        <button class="btn-seguir">
+                            Seguir
+                        </button>
+
+                    </div>
+
+                    <p class="descricao-comunidade">
+                        Um espaço para os fãs de RPG. Converse sobre histórias,
+                        personagens, builds, jogos e suas aventuras favoritas.
+                    </p>
+
+                    <div class="estatisticas-comunidade">
+                        <span><strong>18 mil</strong> membros</span>
+                        <span><strong>860</strong> publicações</span>
+                    </div>
+                </article>
+
+                <!-- Comunidade 3 -->
+                <article
+                    class="card-comunidade"
+                    data-membros="15000"
+                    data-recente="1"
+                >
+                    <div class="capa-comunidade capa-minecraft">
+                        <span>MINECRAFT</span>
+                    </div>
+
+                    <div class="informacoes-comunidade">
+
+                        <div class="icone-comunidade icone-minecraft">
+                            ⛏️
+                        </div>
+
+                        <div class="dados-comunidade">
+                            <h2>Minecraft Brasil</h2>
+                            <span class="nome-comunidade">@minecraftbr</span>
+                        </div>
+
+                        <button class="btn-seguir">
+                            Seguir
+                        </button>
+
+                    </div>
+
+                    <p class="descricao-comunidade">
+                        Compartilhe construções, sementes, aventuras,
+                        servidores e tudo que envolve o universo Minecraft.
+                    </p>
+
+                    <div class="estatisticas-comunidade">
+                        <span><strong>15 mil</strong> membros</span>
+                        <span><strong>740</strong> publicações</span>
+                    </div>
+                </article>
+
+                <!-- Comunidade 4 -->
+                <article
+                    class="card-comunidade"
+                    data-membros="9400"
+                    data-recente="4"
+                >
+                    <div class="capa-comunidade capa-souls">
+                        <span>SOULSLIKE</span>
+                    </div>
+
+                    <div class="informacoes-comunidade">
+
+                        <div class="icone-comunidade icone-souls">
+                            🗡️
+                        </div>
+
+                        <div class="dados-comunidade">
+                            <h2>Soulslike Brasil</h2>
+                            <span class="nome-comunidade">@soulslikebr</span>
+                        </div>
+
+                        <button class="btn-seguir">
+                            Seguir
+                        </button>
+
+                    </div>
+
+                    <p class="descricao-comunidade">
+                        Para quem gosta de desafios. Discussões sobre Dark Souls,
+                        Elden Ring, Bloodborne e outros jogos do gênero.
+                    </p>
+
+                    <div class="estatisticas-comunidade">
+                        <span><strong>9,4 mil</strong> membros</span>
+                        <span><strong>520</strong> publicações</span>
+                    </div>
+                </article>
+
+                <!-- Comunidade 5 -->
+                <article
+                    class="card-comunidade"
+                    data-membros="8100"
+                    data-recente="3"
+                >
+                    <div class="capa-comunidade capa-playstation">
+                        <span>PLAYSTATION</span>
+                    </div>
+
+                    <div class="informacoes-comunidade">
+
+                        <div class="icone-comunidade icone-playstation">
+                            🎮
+                        </div>
+
+                        <div class="dados-comunidade">
+                            <h2>PlayStation BR</h2>
+                            <span class="nome-comunidade">@playstationbr</span>
+                        </div>
+
+                        <button class="btn-seguir">
+                            Seguir
+                        </button>
+
+                    </div>
+
+                    <p class="descricao-comunidade">
+                        Notícias, lançamentos, recomendações e conversas
+                        sobre o universo PlayStation.
+                    </p>
+
+                    <div class="estatisticas-comunidade">
+                        <span><strong>8,1 mil</strong> membros</span>
+                        <span><strong>390</strong> publicações</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Mensagem exibida quando não há resultados -->
+            <p class="mensagem-vazia" id="mensagem-vazia" hidden>
+                Nenhuma comunidade encontrada.
+            </p>
+
+        </section>
+
+        <!-- Barra lateral -->
+        <aside class="lateral">
+
+            <!-- Comunidades em alta -->
+            <div class="card-lateral">
+                <h3>Comunidades em alta</h3>
+
+                <div class="comunidade">
+                    <div>
+                        <strong>GTA Brasil</strong>
+                        <span>32 mil membros</span>
+                    </div>
+                    <button class="btn-sugestao">+</button>
+                </div>
+
+                <div class="comunidade">
+                    <div>
+                        <strong>Mundo RPG</strong>
+                        <span>18 mil membros</span>
+                    </div>
+                    <button class="btn-sugestao">+</button>
+                </div>
+
+                <div class="comunidade">
+                    <div>
+                        <strong>Minecraft Brasil</strong>
+                        <span>15 mil membros</span>
+                    </div>
+                    <button class="btn-sugestao">+</button>
+                </div>
+            </div>
+
+            <!-- Sugestões de comunidades -->
+            <div class="card-lateral">
+                <h3>Talvez você goste</h3>
+
+                <div class="comunidade">
+                    <div>
+                        <strong>PC Gamers</strong>
+                        <span>6,2 mil membros</span>
+                    </div>
+                    <button class="btn-sugestao">+</button>
+                </div>
+
+                <div class="comunidade">
+                    <div>
+                        <strong>Indie Games</strong>
+                        <span>4,8 mil membros</span>
+                    </div>
+                    <button class="btn-sugestao">+</button>
+                </div>
+
+                <div class="comunidade">
+                    <div>
+                        <strong>Xbox Brasil</strong>
+                        <span>7,5 mil membros</span>
+                    </div>
+                    <button class="btn-sugestao">+</button>
+                </div>
+            </div>
+
+        </aside>
+
+    </main>
+
+
+</body>
+</html>
