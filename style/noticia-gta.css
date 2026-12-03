@@ -748,3 +748,48 @@ input {
     .noticia-conteudo h1 { font-size: 24px; }
     .comentario { flex-wrap: wrap; }
 }
+
+
+/* INTERAÇÕES DA MATÉRIA GTA VI — preserva a responsividade existente */
+.botao-curtir {
+    border: 0;
+    background: transparent;
+    color: #EF5FA7;
+    font: inherit;
+    cursor: pointer;
+    padding: 8px 2px;
+    text-align: left;
+}
+.botao-curtir[aria-pressed="true"] { color: #FF74B4; font-weight: bold; }
+.botao-curtir:hover, .botao-responder:hover, .botao-ver-respostas:hover { text-decoration: underline; }
+.botao-curtir:focus-visible, .botao-responder:focus-visible, .botao-ver-respostas:focus-visible {
+    outline: 2px solid #ABADFF;
+    outline-offset: 3px;
+}
+.noticia-seguir.seguindo, .comentario-seguir.seguindo {
+    background-color: #4751FF;
+    color: #FFFFFF;
+}
+.noticia-feedback {
+    color: #ABADFF;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 8px 0 16px;
+    overflow-wrap: anywhere;
+}
+.comentario-campo .noticia-feedback { text-align: left; margin: 8px 0 0; }
+.botao-responder, .botao-ver-respostas {
+    border: 0;
+    background: transparent;
+    color: #7C81FF;
+    font: inherit;
+    cursor: pointer;
+    padding: 3px 2px;
+    text-align: left;
+}
+.botao-ver-respostas { margin-left: 12px; }
+.comentario-respostas-aviso { color: #ABADFF; font-size: 12px; margin-top: 8px; }
+@media (max-width: 380px) {
+    .comentario-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .botao-ver-respostas { margin-left: 0; }
+}

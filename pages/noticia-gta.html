@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notícias - GameZone</title>
+    <title>GTA VI - GameZone</title>
     <link rel="stylesheet" href="../style/noticia-gta.css">
 </head>
 
@@ -63,7 +63,7 @@
                         <strong>GameZone Redação</strong>
                         <span>Publicado hoje às 19:24</span>
                     </div>
-                    <button type="button" class="noticia-seguir">Seguir</button>
+                    <button type="button" class="noticia-seguir" data-usuario="GameZone Redação" aria-pressed="false">Seguir</button>
                 </div>
 
                 <div class="noticia-texto">
@@ -94,31 +94,34 @@
                 </div>
 
                 <div class="noticia-acoes">
-                    <span>♡ 1,8 mil</span>
-                    <span>💬 326</span>
-                    <button type="button" class="botao-compartilhar">Compartilhar</button>
+                    <button type="button" id="botaoCurtirNoticia" class="botao-curtir" aria-pressed="false">♡ 1,8 mil</button>
+                    <span id="contadorComentariosAcao">💬 326</span>
+                    <button type="button" id="botaoCompartilhar" class="botao-compartilhar">Compartilhar</button>
                 </div>
+                <p id="mensagemCompartilhar" class="noticia-feedback" role="status" aria-live="polite" hidden></p>
 
                 <!-- Área de comentários -->
                 <section class="noticia-comentarios">
-                    <h2>Comentários <span>(326)</span></h2>
+                    <h2>Comentários <span id="contadorComentariosTitulo">(326)</span></h2>
 
                     <div class="comentario-formulario">
                         <div class="comentario-avatar avatar-eu">EU</div>
                         <div class="comentario-campo">
-                            <textarea placeholder="Deixe seu comentário sobre essa notícia..."></textarea>
-                            <button type="button" class="botao-comentar">Comentar →</button>
+                            <textarea id="campoComentario" maxlength="800" placeholder="Deixe seu comentário sobre essa notícia..."></textarea>
+                            <button type="button" id="botaoComentar" class="botao-comentar">Comentar →</button>
+                            <p id="mensagemComentario" class="noticia-feedback" role="status" aria-live="polite"></p>
                         </div>
                     </div>
 
+                    <div id="listaComentarios">
                     <div class="comentario">
                         <div class="comentario-avatar avatar-jo">JO</div>
                         <div class="comentario-conteudo">
                             <p class="comentario-dados"><strong>Joaoplay227</strong> <span>♥ 1,8 mil · Publicado hoje às 19:19</span></p>
                             <p>Esse jogo tem tudo para ser o melhor da década, só espero que não exagerem no realismo extremo.</p>
-                            <p class="comentario-links">Responder <a href="#comentarios">Ver mais 50 respostas</a></p>
+                            <p class="comentario-links"><button type="button" class="botao-responder" data-usuario="Joaoplay227">Responder</button> <button type="button" class="botao-ver-respostas">Ver mais 50 respostas</button></p>
                         </div>
-                        <button type="button" class="comentario-seguir">Seguir</button>
+                        <button type="button" class="comentario-seguir" data-usuario="Joaoplay227" aria-pressed="false">Seguir</button>
                     </div>
 
                     <div class="comentario">
@@ -126,9 +129,9 @@
                         <div class="comentario-conteudo">
                             <p class="comentario-dados"><strong>Carlinhos.maia777</strong> <span>♥ 5 · Publicado hoje às 20:35</span></p>
                             <p>Isso vai ser simplesmente incrível!!!</p>
-                            <p class="comentario-links">Responder</p>
+                            <p class="comentario-links"><button type="button" class="botao-responder" data-usuario="Carlinhos.maia777">Responder</button></p>
                         </div>
-                        <button type="button" class="comentario-seguir">Seguir</button>
+                        <button type="button" class="comentario-seguir" data-usuario="Carlinhos.maia777" aria-pressed="false">Seguir</button>
                     </div>
 
                     <div class="comentario">
@@ -136,9 +139,9 @@
                         <div class="comentario-conteudo">
                             <p class="comentario-dados"><strong>Lucazsx.silva</strong> <span>♥ 100 · Publicado hoje às 20:14</span></p>
                             <p>Esse lançamento está sendo aguardado há tanto tempo, a Rockstar podia lançar um trailer oficial de gameplay logo.</p>
-                            <p class="comentario-links">Responder <a href="#comentarios">Ver mais 2 respostas</a></p>
+                            <p class="comentario-links"><button type="button" class="botao-responder" data-usuario="Lucazsx.silva">Responder</button> <button type="button" class="botao-ver-respostas">Ver mais 2 respostas</button></p>
                         </div>
-                        <button type="button" class="comentario-seguir">Seguir</button>
+                        <button type="button" class="comentario-seguir" data-usuario="Lucazsx.silva" aria-pressed="false">Seguir</button>
                     </div>
 
                     <div class="comentario" id="comentarios">
@@ -146,12 +149,13 @@
                         <div class="comentario-conteudo">
                             <p class="comentario-dados"><strong>Albuquerque_th11</strong> <span>♥ 1 mil · Publicado hoje às 23:46</span></p>
                             <p>A cada novidade minha expectativa aumenta mais. Vice City está linda e parece que a Rockstar caprichou demais nos detalhes.</p>
-                            <p class="comentario-links">Responder <a href="#comentarios">Ver mais 10 respostas</a></p>
+                            <p class="comentario-links"><button type="button" class="botao-responder" data-usuario="Albuquerque_th11">Responder</button> <button type="button" class="botao-ver-respostas">Ver mais 10 respostas</button></p>
                         </div>
-                        <button type="button" class="comentario-seguir">Seguir</button>
+                        <button type="button" class="comentario-seguir" data-usuario="Albuquerque_th11" aria-pressed="false">Seguir</button>
                     </div>
 
-                    <button type="button" class="carregar-comentarios">Carregar mais comentários</button>
+                    </div>
+                    <button type="button" id="botaoCarregarComentarios" class="carregar-comentarios">Carregar mais comentários</button>
                 </section>
             </article>
 
@@ -195,7 +199,7 @@
                     <div class="noticia-avatar">GZ</div>
                     <h2>GameZone Redação</h2>
                     <p>42 mil seguidores · 1,2 mil matérias</p>
-                    <button type="button" class="noticia-seguir">Seguir</button>
+                    <button type="button" class="noticia-seguir" data-usuario="GameZone Redação" aria-pressed="false">Seguir</button>
                 </div>
             </aside>
         </div>
