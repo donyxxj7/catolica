@@ -1,0 +1,324 @@
+
+/* ========================================
+   PÁGINA DE COMUNIDADES
+======================================== */
+
+/* Área de busca e filtros */
+.controles-comunidades {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.campo-busca-comunidades {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 13px 16px;
+    background-color: #171727;
+    border: 1px solid #0020E1;
+    border-radius: 10px;
+}
+
+.campo-busca-comunidades span {
+    color: #ABADFF;
+    font-size: 22px;
+}
+
+.campo-busca-comunidades input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ECEDF8;
+    font-size: 14px;
+}
+
+.campo-busca-comunidades input::placeholder {
+    color: #ABADFF;
+}
+
+/* Botões de filtro */
+.filtros-comunidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filtro {
+    padding: 9px 17px;
+    background-color: #171727;
+    color: #ABADFF;
+    border: 1px solid #0020E1;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filtro:hover {
+    background-color: #000F89;
+    color: #ECEDF8;
+}
+
+.filtro.ativo {
+    background-color: #0020E1;
+    color: #ECEDF8;
+    border-color: #4751FF;
+}
+
+/* Lista de comunidades */
+.lista-comunidades {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Card individual */
+.card-comunidade {
+    overflow: hidden;
+    background-color: #171727;
+    border: 1px solid #0020E1;
+    border-radius: 14px;
+    transition: 0.2s;
+}
+
+.card-comunidade:hover {
+    border-color: #7C81FF;
+    transform: translateY(-2px);
+}
+
+/* Capa de cada comunidade */
+.capa-comunidade {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 115px;
+    overflow: hidden;
+}
+
+.capa-comunidade span {
+    color: #ECEDF8;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 8px #000;
+}
+
+.capa-gta {
+    background: linear-gradient(135deg, #171717, #4b3434, #171717);
+}
+
+.capa-rpg {
+    background: linear-gradient(135deg, #171727, #563b85, #171727);
+}
+
+.capa-minecraft {
+    background: linear-gradient(135deg, #244b2d, #567b3c, #172d1c);
+}
+
+.capa-souls {
+    background: linear-gradient(135deg, #171717, #633c30, #171717);
+}
+
+.capa-playstation {
+    background: linear-gradient(135deg, #000448, #0020E1, #000448);
+}
+
+/* Informações principais do card */
+.informacoes-comunidade {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 16px 18px 8px;
+}
+
+.icone-comunidade {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    font-size: 24px;
+    background-color: #000F89;
+    border: 1px solid #4751FF;
+}
+
+.icone-gta {
+    background-color: #47342c;
+}
+
+.icone-rpg {
+    background-color: #3c2b62;
+}
+
+.icone-minecraft {
+    background-color: #254a2e;
+}
+
+.icone-souls {
+    background-color: #4b3028;
+}
+
+.icone-playstation {
+    background-color: #001b80;
+}
+
+.dados-comunidade {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.dados-comunidade h2 {
+    color: #ECEDF8;
+    font-size: 16px;
+    margin: 0;
+}
+
+.nome-comunidade {
+    color: #ABADFF;
+    font-size: 13px;
+}
+
+/* Botão seguir */
+.btn-seguir {
+    margin-left: auto;
+    padding: 8px 17px;
+    background-color: #0020E1;
+    color: #ECEDF8;
+    border: 1px solid #4751FF;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-seguir:hover {
+    background-color: #4751FF;
+}
+
+.btn-seguir.seguindo {
+    background-color: transparent;
+    border-color: #7C81FF;
+    color: #D8D9FF;
+}
+
+/* Descrição e estatísticas */
+.descricao-comunidade {
+    padding: 8px 18px;
+    margin: 0;
+    color: #D8D9FF;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.estatisticas-comunidade {
+    display: flex;
+    gap: 22px;
+    padding: 12px 18px 17px;
+    color: #ABADFF;
+    font-size: 13px;
+}
+
+.estatisticas-comunidade strong {
+    color: #ECEDF8;
+}
+
+/* Mensagem sem resultados */
+.mensagem-vazia {
+    padding: 25px 15px;
+    text-align: center;
+    color: #ABADFF;
+    background-color: #171727;
+    border: 1px solid #0020E1;
+    border-radius: 12px;
+}
+
+/* Botões das sugestões na lateral */
+.btn-sugestao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+.btn-sugestao.adicionado {
+    background-color: #0020E1;
+    color: #ECEDF8;
+    border-color: #4751FF;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 1280px) {
+    .inicio {
+        width: 95%;
+    }
+
+    .conteudo-principal {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .lateral {
+        width: 32%;
+    }
+}
+
+@media (max-width: 850px) {
+    .inicio {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .conteudo-principal,
+    .lateral {
+        width: 100%;
+    }
+
+    .lateral {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+}
+
+@media (max-width: 550px) {
+    .lateral {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .informacoes-comunidade {
+        flex-wrap: wrap;
+    }
+
+    .btn-seguir {
+        margin-left: auto;
+    }
+
+    .estatisticas-comunidade {
+        flex-wrap: wrap;
+        gap: 10px 18px;
+    }
+
+    .capa-comunidade {
+        height: 90px;
+    }
+
+    .capa-comunidade span {
+        font-size: 22px;
+    }
+}
