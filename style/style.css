@@ -1,17 +1,8 @@
-/* ============================= */
-/* RESET BÁSICO */
-/* Remove espaçamentos padrão do navegador */
-/* ============================= */
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
-
-
-/* CONFIGURAÇÕES GERAIS DA PÁGINA */
 
 body {
     font-family: Arial, sans-serif;
@@ -19,24 +10,15 @@ body {
     color: #ECEDF8;
 }
 
-
-/* Remove o sublinhado padrão dos links */
 a {
     text-decoration: none;
     color: inherit;
 }
 
-
-/* Faz botões e inputs usarem a mesma fonte da página */
 button,
 input {
     font-family: inherit;
 }
-
-
-
-/* HEADER */
-/* Barra superior da página */
 
 .header {
     width: 100%;
@@ -46,13 +28,8 @@ input {
     border-bottom: 1px solid #0020E1;
 }
 
-
-
-/* CONTAINER DO HEADER */
-/* Centraliza os itens dentro do header */
-
 .container {
-    width: 1280px;
+    width: min(1280px, calc(100% - 32px));
     height: 80px;
 
     margin: 0 auto;
@@ -60,10 +37,6 @@ input {
     display: flex;
     align-items: center;
 }
-
-
-
-/* LOGO GAMEZONE */
 
 .logo {
     font-size: 28px;
@@ -74,11 +47,6 @@ input {
     margin-right: 48px;
 }
 
-
-
-/* MENU DE NAVEGAÇÃO */
-/* Início, Explorar, Notícias... */
-
 .menu {
     display: flex;
     align-items: center;
@@ -86,8 +54,6 @@ input {
     gap: 32px;
 }
 
-
-/* Estilo padrão dos links do menu */
 .menu a {
     font-size: 16px;
 
@@ -96,22 +62,14 @@ input {
     transition: 0.2s;
 }
 
-
-/* Cor quando passa o mouse em cima */
 .menu a:hover {
     color: #7C81FF;
 }
 
-
-/* Página atual selecionada */
 .menu .ativo {
     color: #FFFFFF;
     font-weight: bold;
 }
-
-
-
-/* CAMPO DE PESQUISA */
 
 .pesquisa {
     width: 312px;
@@ -130,16 +88,12 @@ input {
     padding: 0 16px;
 }
 
-
-/* Ícone da pesquisa */
 .pesquisa span {
     color: #D8D9FF;
 
     margin-right: 10px;
 }
 
-
-/* Campo onde o usuário digita */
 .pesquisa input {
     width: 100%;
 
@@ -153,14 +107,9 @@ input {
     font-size: 14px;
 }
 
-
-/* Texto que aparece antes de digitar */
 .pesquisa input::placeholder {
     color: #ABADFF;
 }
-
-
-/* BOTÃO PUBLICAR */
 
 .btn-publicar {
     width: 120px;
@@ -173,22 +122,19 @@ input {
     border-radius: 12px;
 
     display: flex;
-
     justify-content: center;
     align-items: center;
 
     font-weight: bold;
 
     color: #FFFFFF;
+
+    transition: 0.2s;
 }
 
-
-/* Cor do botão ao passar o mouse */
 .btn-publicar:hover {
     background-color: #7C81FF;
 }
-
-/* PERFIL / AVATAR */
 
 .perfil {
     width: 40px;
@@ -199,10 +145,10 @@ input {
     border-radius: 50%;
 
     overflow: hidden;
+
+    flex-shrink: 0;
 }
 
-
-/* Faz a imagem ocupar o círculo inteiro */
 .perfil img {
     width: 100%;
     height: 100%;
@@ -210,14 +156,13 @@ input {
     object-fit: cover;
 }
 
-/* CONTEÚDO PRINCIPAL */
-
 main {
     width: 100%;
 }
 
 .inicio {
-    width: 1280px;
+    width: min(1280px, calc(100% - 32px));
+
     margin: 0 auto;
 
     display: flex;
@@ -228,15 +173,10 @@ main {
     padding-bottom: 64px;
 }
 
-
-
-/* ÁREA DO FEED */
-
 .conteudo-principal {
-    width: 850px;
+    flex: 1;
+    min-width: 0;
 }
-
-/* TÍTULO DA PÁGINA */
 
 .titulo-pagina {
     margin-bottom: 24px;
@@ -244,15 +184,15 @@ main {
 
 .titulo-pagina h1 {
     font-size: 32px;
+
     margin-bottom: 8px;
 }
 
 .titulo-pagina p {
     font-size: 16px;
+
     color: #ABADFF;
 }
-
-/* POSTS */
 
 .post {
     background-color: #11111B;
@@ -264,8 +204,6 @@ main {
 
     margin-bottom: 24px;
 }
-
-/* USUÁRIO DO POST */
 
 .post-usuario {
     display: flex;
@@ -283,6 +221,8 @@ main {
     border-radius: 50%;
 
     object-fit: cover;
+
+    flex-shrink: 0;
 }
 
 .post-usuario div {
@@ -296,10 +236,9 @@ main {
 
 .post-usuario span {
     font-size: 13px;
+
     color: #ABADFF;
 }
-
-/* CONTEÚDO DO POST */
 
 .categoria {
     display: inline-block;
@@ -328,9 +267,6 @@ main {
     margin-bottom: 16px;
 }
 
-
-/* Imagem principal da publicação */
-
 .post-imagem {
     width: 100%;
     height: 320px;
@@ -338,9 +274,9 @@ main {
     border-radius: 12px;
 
     object-fit: cover;
-}
 
-/* BOTÕES DO POST */
+    display: block;
+}
 
 .post-acoes {
     display: flex;
@@ -358,20 +294,19 @@ main {
     color: #D8D9FF;
 
     cursor: pointer;
+
+    transition: 0.2s;
 }
 
 .post-acoes button:hover {
     color: #7C81FF;
 }
 
-/* BARRA LATERAL */
-/* Jogos em alta e comunidades */
-
 .lateral {
     width: 398px;
-}
 
-/* CARDS DA BARRA LATERAL */
+    flex-shrink: 0;
+}
 
 .card-lateral {
     background-color: #000F89;
@@ -384,16 +319,11 @@ main {
     margin-bottom: 24px;
 }
 
-
-/* Título dos cards laterais */
 .card-lateral h2 {
     font-size: 20px;
 
     margin-bottom: 16px;
 }
-
-
-/* JOGOS EM ALTA */
 
 .jogo {
     display: flex;
@@ -404,29 +334,21 @@ main {
     border-bottom: 1px solid #0020E1;
 }
 
-
-/* Remove a linha do último jogo */
 .jogo:last-child {
     border-bottom: none;
 }
 
-
-/* Nome do jogo */
 .jogo strong {
     font-size: 15px;
 
     margin-bottom: 4px;
 }
 
-
-/* Quantidade de publicações */
 .jogo span {
     font-size: 13px;
 
     color: #ABADFF;
 }
-
-/* COMUNIDADES */
 
 .comunidade {
     display: flex;
@@ -440,37 +362,27 @@ main {
     border-bottom: 1px solid #0020E1;
 }
 
-
-/* Remove a linha da última comunidade */
 .comunidade:last-child {
     border-bottom: none;
 }
 
-
-/* Informações da comunidade */
 .comunidade div {
     display: flex;
     flex-direction: column;
 }
 
-
-/* Nome da comunidade */
 .comunidade strong {
     font-size: 15px;
 
     margin-bottom: 4px;
 }
 
-
-/* Quantidade de membros */
 .comunidade span {
     font-size: 13px;
 
     color: #ABADFF;
 }
 
-
-/* Botão seguir */
 .comunidade button {
     background-color: transparent;
 
@@ -482,137 +394,412 @@ main {
     color: #FFFFFF;
 
     cursor: pointer;
+
+    transition: 0.2s;
+
+    flex-shrink: 0;
 }
 
-
-/* Efeito ao passar o mouse */
 .comunidade button:hover {
     background-color: #4751FF;
 }
 
-/* BARRA LATERAL */
-/* Jogos em alta e comunidades */
+@media (max-width: 1100px) {
 
-.lateral {
-    width: 398px;
+    .logo {
+        margin-right: 24px;
+    }
+
+    .menu {
+        gap: 20px;
+    }
+
+    .pesquisa {
+        width: 240px;
+
+        margin-left: 20px;
+    }
+
+    .btn-publicar {
+        margin-left: 16px;
+    }
+
+    .lateral {
+        width: 320px;
+    }
 }
 
+@media (max-width: 900px) {
 
-/* CARDS LATERAIS */
+    .header {
+        height: auto;
+    }
 
-.card-lateral {
-    background-color: #000F89;
+    .container {
+        height: auto;
+        min-height: 80px;
 
-    border: 1px solid #0020E1;
-    border-radius: 16px;
+        padding: 16px 0;
 
-    padding: 20px;
+        flex-wrap: wrap;
 
-    margin-bottom: 24px;
+        gap: 16px;
+    }
+
+    .logo {
+        margin-right: auto;
+    }
+
+    .btn-publicar {
+        margin-left: 0;
+    }
+
+    .perfil {
+        margin-left: 0;
+    }
+
+    .menu {
+        order: 4;
+
+        width: 100%;
+
+        overflow-x: auto;
+
+        gap: 24px;
+
+        padding-bottom: 4px;
+
+        scrollbar-width: none;
+    }
+
+    .menu::-webkit-scrollbar {
+        display: none;
+    }
+
+    .menu a {
+        white-space: nowrap;
+    }
+
+    .pesquisa {
+        order: 5;
+
+        width: 100%;
+
+        margin-left: 0;
+    }
+
+    .inicio {
+        flex-direction: column;
+
+        gap: 24px;
+    }
+
+    .conteudo-principal {
+        width: 100%;
+    }
+
+    .lateral {
+        width: 100%;
+    }
 }
 
+@media (max-width: 600px) {
 
-/* Título dos cards laterais */
-.card-lateral h2 {
-    font-size: 20px;
+    .header {
+        height: auto;
 
-    margin-bottom: 16px;
+        background: linear-gradient(135deg,
+                #17178F 0%,
+                #000F89 55%,
+                #000448 100%);
+
+        padding: 16px 0 12px;
+    }
+
+    .container {
+        width: calc(100% - 28px);
+        height: auto;
+
+        margin: 0 auto;
+        padding: 0;
+
+        display: grid;
+
+        grid-template-columns: 1fr auto auto;
+
+        grid-template-areas:
+            "logo publicar perfil"
+            "pesquisa pesquisa pesquisa"
+            "menu menu menu";
+
+        align-items: center;
+
+        gap: 14px 10px;
+    }
+
+    .logo {
+        grid-area: logo;
+
+        margin: 0;
+
+        font-size: 22px;
+        font-weight: 700;
+
+        white-space: nowrap;
+    }
+
+    .btn-publicar {
+        grid-area: publicar;
+
+        width: auto;
+        height: 38px;
+
+        margin: 0;
+
+        padding: 0 14px;
+
+        border-radius: 10px;
+
+        font-size: 13px;
+
+        white-space: nowrap;
+    }
+
+    .perfil {
+        grid-area: perfil;
+
+        width: 38px;
+        height: 38px;
+
+        margin: 0;
+    }
+
+    .pesquisa {
+        grid-area: pesquisa;
+
+        width: 100%;
+        height: 42px;
+
+        margin: 0;
+
+        border-radius: 14px;
+
+        background-color: rgba(17, 17, 27, 0.9);
+    }
+
+    .menu {
+        grid-area: menu;
+
+        width: 100%;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        gap: 8px;
+
+        padding: 2px 0 0;
+
+        overflow: visible;
+    }
+
+    .menu a {
+        flex: 1;
+
+        text-align: center;
+
+        font-size: 13px;
+
+        padding: 8px 3px;
+
+        border-radius: 8px;
+
+        white-space: nowrap;
+    }
+
+    .menu a:hover {
+        background-color: rgba(255, 255, 255, 0.08);
+    }
+
+    .menu .ativo {
+        background-color: rgba(71, 81, 255, 0.35);
+
+        color: #FFFFFF;
+    }
 }
 
-/* JOGOS EM ALTA */
+@media (max-width: 600px) {
 
-.jogo {
-    display: flex;
-    flex-direction: column;
+    .container {
+        width: calc(100% - 24px);
 
-    padding: 12px 0;
+        gap: 12px;
+    }
 
-    border-bottom: 1px solid #0020E1;
+    .inicio {
+        width: calc(100% - 24px);
+
+        padding-top: 24px;
+        padding-bottom: 40px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .menu {
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .btn-publicar {
+        width: auto;
+        height: 40px;
+
+        padding: 0 14px;
+
+        font-size: 14px;
+    }
+
+    .perfil {
+        width: 38px;
+        height: 38px;
+    }
+
+    .pesquisa {
+        height: 42px;
+    }
+
+    .titulo-pagina {
+        margin-bottom: 20px;
+    }
+
+    .titulo-pagina h1 {
+        font-size: 28px;
+    }
+
+    .titulo-pagina p {
+        font-size: 15px;
+    }
+
+    .post {
+        padding: 16px;
+
+        border-radius: 14px;
+    }
+
+    .post-conteudo h2 {
+        font-size: 19px;
+
+        line-height: 1.3;
+    }
+
+    .post-conteudo p {
+        font-size: 14px;
+    }
+
+    .post-imagem {
+        height: auto;
+        max-height: 300px;
+    }
+
+    .post-acoes {
+        flex-wrap: wrap;
+
+        gap: 14px 18px;
+    }
+
+    .card-lateral {
+        padding: 16px;
+    }
 }
 
+@media (max-width: 400px) {
 
-/* Remove a linha do último item */
-.jogo:last-child {
-    border-bottom: none;
-}
+    .container {
+        width: calc(100% - 20px);
+    }
 
+    .inicio {
+        width: calc(100% - 20px);
+    }
 
-/* Nome do jogo */
-.jogo strong {
-    font-size: 15px;
+    .logo {
+        font-size: 22px;
+    }
 
-    margin-bottom: 4px;
-}
+    .btn-publicar {
+        height: 38px;
 
+        padding: 0 12px;
 
-/* Quantidade de publicações */
-.jogo span {
-    font-size: 13px;
+        font-size: 13px;
+    }
 
-    color: #ABADFF;
-}
+    .perfil {
+        width: 36px;
+        height: 36px;
+    }
 
+    .menu {
+        gap: 16px;
+    }
 
-/* COMUNIDADES */
+    .menu a {
+        font-size: 13px;
+    }
 
-.comunidade {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    .titulo-pagina h1 {
+        font-size: 26px;
+    }
 
-    gap: 12px;
+    .titulo-pagina p {
+        font-size: 14px;
+    }
 
-    padding: 12px 0;
+    .post {
+        padding: 14px;
+    }
 
-    border-bottom: 1px solid #0020E1;
-}
+    .post-usuario {
+        gap: 10px;
+    }
 
+    .post-usuario img {
+        width: 36px;
+        height: 36px;
+    }
 
-/* Remove a linha da última comunidade */
-.comunidade:last-child {
-    border-bottom: none;
-}
+    .post-conteudo h2 {
+        font-size: 18px;
+    }
 
+    .post-conteudo p {
+        font-size: 14px;
+    }
 
-/* Informações da comunidade */
-.comunidade div {
-    display: flex;
-    flex-direction: column;
-}
+    .post-acoes {
+        gap: 12px 16px;
+    }
 
+    .post-acoes button {
+        font-size: 13px;
+    }
 
-/* Nome da comunidade */
-.comunidade strong {
-    font-size: 15px;
+    .card-lateral h2 {
+        font-size: 18px;
+    }
 
-    margin-bottom: 4px;
-}
+    .comunidade {
+        gap: 8px;
+    }
 
+    .comunidade button {
+        padding: 6px 10px;
 
-/* Quantidade de membros */
-.comunidade span {
-    font-size: 13px;
-
-    color: #ABADFF;
-}
-
-
-/* Botão seguir */
-.comunidade button {
-    background-color: transparent;
-
-    border: 1px solid #4751FF;
-    border-radius: 8px;
-
-    padding: 6px 12px;
-
-    color: #FFFFFF;
-
-    cursor: pointer;
-}
-
-
-/* Efeito ao passar o mouse */
-.comunidade button:hover {
-    background-color: #4751FF;
+        font-size: 12px;
+    }
 }
