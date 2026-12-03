@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explorar | GameZone</title>
+
+    <link rel="stylesheet" href="../style/explorar.css">
+</head>
+
+<body>
+
+    <!-- ============================= -->
+    <!-- HEADER -->
+    <!-- ============================= -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                GameZone
+            </a>
+
+            <nav class="menu">
+                <a href="index.html">Início</a>
+                <a href="explorar.html" class="ativo">Explorar</a>
+                <a href="noticias.html">Notícias</a>
+                <a href="comunidades.html">Comunidade</a>
+
+            </nav>
+
+            <div class="pesquisa">
+
+                <span>⌕</span>
+
+                <input type="text" id="campoPesquisa" aria-label="Buscar jogos" placeholder="Buscar jogos...">
+
+            </div>
+
+            <a href="publicar.html" class="btn-publicar">
+                + Publicar
+            </a>
+
+            <a href="perfil.html" class="perfil">
+                <img src="../assets/explorar-perfil.svg" alt="Foto de perfil">
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ============================= -->
+    <!-- CONTEÚDO PRINCIPAL -->
+    <!-- ============================= -->
+
+    <main>
+
+        <section class="explorar">
+
+            <!-- CONTEÚDO ESQUERDO -->
+
+            <div class="conteudo-principal">
+
+                <!-- TÍTULO -->
+
+                <div class="titulo-pagina">
+
+                    <h1>Explorar</h1>
+
+                    <p>
+                        Escolha um jogo para ler as notícias dele.
+                    </p>
+
+                </div>
+
+
+                <!-- FILTROS -->
+
+                <div class="filtros">
+
+                    <button class="filtro ativo" data-categoria="todos">
+                        Todos
+                    </button>
+
+                    <button class="filtro" data-categoria="acao">
+                        Ação
+                    </button>
+
+                    <button class="filtro" data-categoria="rpg">
+                        RPG
+                    </button>
+
+                    <button class="filtro" data-categoria="aventura">
+                        Aventura
+                    </button>
+
+                    <button class="filtro" data-categoria="competitivo">
+                        Competitivo
+                    </button>
+
+                    <button class="filtro" data-categoria="sandbox">
+                        Sandbox
+                    </button>
+
+                </div>
+
+
+                <!-- JOGOS -->
+
+                <div class="grid-jogos">
+
+                    <!-- GTA VI -->
+
+                    <button type="button" class="card-jogo" popovertarget="jogo-gta-vi" data-categoria="acao">
+
+                        <div class="capa-jogo gta">
+
+                            <span>GTA VI</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                AÇÃO
+                            </span>
+
+                            <h2>
+                                GTA VI
+                            </h2>
+
+                            <p>
+                                Notícias, discussões e expectativas sobre
+                                um dos jogos mais aguardados.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>Ver notícias →</span>
+                            </div>
+
+                        </div>
+
+                    </button>
+
+
+                    <!-- HOGWARTS LEGACY -->
+
+                    <button type="button" class="card-jogo" popovertarget="jogo-hogwarts-legacy" data-categoria="rpg">
+
+                        <div class="capa-jogo hogwarts">
+
+                            <span>Hogwarts Legacy</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                RPG
+                            </span>
+
+                            <h2>
+                                Hogwarts Legacy
+                            </h2>
+
+                            <p>
+                                Explore Hogwarts e acompanhe dicas,
+                                descobertas e discussões da comunidade.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>Ver notícias →</span>
+                            </div>
+
+                        </div>
+
+                    </button>
+
+
+                    <!-- MINECRAFT -->
+
+                    <button type="button" class="card-jogo" popovertarget="jogo-minecraft" data-categoria="sandbox">
+
+                        <div class="capa-jogo minecraft">
+
+                            <span>Minecraft</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                SANDBOX
+                            </span>
+
+                            <h2>
+                                Minecraft
+                            </h2>
+
+                            <p>
+                                Construções, sobrevivência, servidores
+                                e criatividade sem limites.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>Ver notícias →</span>
+                            </div>
+
+                        </div>
+
+                    </button>
+
+
+                    <!-- VALORANT -->
+
+                    <button type="button" class="card-jogo" popovertarget="jogo-valorant" data-categoria="competitivo">
+
+                        <div class="capa-jogo valorant">
+
+                            <span>Valorant</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                COMPETITIVO
+                            </span>
+
+                            <h2>
+                                Valorant
+                            </h2>
+
+                            <p>
+                                Estratégias, agentes, partidas competitivas
+                                e novidades do cenário.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>Ver notícias →</span>
+                            </div>
+
+                        </div>
+
+                    </button>
+
+
+                    <!-- ELDEN RING -->
+
+                    <button type="button" class="card-jogo" popovertarget="jogo-elden-ring" data-categoria="rpg">
+
+                        <div class="capa-jogo elden">
+
+                            <span>Elden Ring</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                RPG
+                            </span>
+
+                            <h2>
+                                Elden Ring
+                            </h2>
+
+                            <p>
+                                Chefes, builds, exploração e desafios
+                                para os jogadores mais persistentes.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>Ver notícias →</span>
+                            </div>
+
+                        </div>
+
+                    </button>
+
+
+                    <!-- THE LAST OF US -->
+
+                    <button type="button" class="card-jogo" popovertarget="jogo-the-last-of-us" data-categoria="aventura">
+
+                        <div class="capa-jogo last">
+
+                            <span>The Last of Us</span>
+
+                        </div>
+
+                        <div class="informacoes-jogo">
+
+                            <span class="categoria">
+                                AVENTURA
+                            </span>
+
+                            <h2>
+                                The Last of Us
+                            </h2>
+
+                            <p>
+                                História, personagens e discussões sobre
+                                uma das franquias mais conhecidas dos games.
+                            </p>
+
+                            <div class="estatisticas">
+                                <span>Ver notícias →</span>
+                            </div>
+
+                        </div>
+
+                    </button>
+
+                </div>
+
+
+                <!-- MENSAGEM QUANDO NÃO ENCONTRA -->
+
+                <div class="sem-resultados" id="semResultados">
+
+                    <h2>Nenhum jogo encontrado</h2>
+
+                    <p>
+                        Tente pesquisar outro nome ou escolher outra categoria.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================= -->
+            <!-- BARRA LATERAL -->
+            <!-- ============================= -->
+
+            <aside class="lateral">
+
+
+                <!-- ASSUNTOS EM ALTA -->
+
+                <div class="card-lateral">
+
+                    <h2>Assuntos em alta</h2>
+
+                    <button type="button" class="assunto" popovertarget="jogo-gta-vi">
+
+                        <span>#1</span>
+
+                        <div>
+                            <strong>GTA VI</strong>
+                            <small>12,4 mil publicações</small>
+                        </div>
+
+                    </button>
+
+
+                    <button type="button" class="assunto" popovertarget="jogo-minecraft">
+
+                        <span>#2</span>
+
+                        <div>
+                            <strong>Minecraft</strong>
+                            <small>7,6 mil publicações</small>
+                        </div>
+
+                    </button>
+
+
+                    <button type="button" class="assunto" popovertarget="jogo-valorant">
+
+                        <span>#3</span>
+
+                        <div>
+                            <strong>Valorant</strong>
+                            <small>6,8 mil publicações</small>
+                        </div>
+
+                    </button>
+
+
+                    <button type="button" class="assunto" popovertarget="jogo-elden-ring">
+
+                        <span>#4</span>
+
+                        <div>
+                            <strong>Elden Ring</strong>
+                            <small>5,9 mil publicações</small>
+                        </div>
+
+                    </button>
+
+                </div>
+
+
+                <!-- COMUNIDADES -->
+
+                <div class="card-lateral">
+
+                    <h2>Comunidades para conhecer</h2>
+
+
+                    <div class="comunidade">
+
+                        <div>
+
+                            <strong>GTA Brasil</strong>
+
+                            <span>
+                                32 mil membros
+                            </span>
+
+                        </div>
+
+                        <button data-fonte="gta-brasil">
+                            Seguir
+                        </button>
+
+                    </div>
+
+
+                    <div class="comunidade">
+
+                        <div>
+
+                            <strong>Mundo RPG</strong>
+
+                            <span>
+                                18 mil membros
+                            </span>
+
+                        </div>
+
+                        <button data-fonte="mundo-rpg">
+                            Seguir
+                        </button>
+
+                    </div>
+
+
+                    <div class="comunidade">
+
+                        <div>
+
+                            <strong>Minecraft Brasil</strong>
+
+                            <span>
+                                25 mil membros
+                            </span>
+
+                        </div>
+
+                        <button data-fonte="minecraftbr">
+                            Seguir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <section popover id="jogo-gta-vi" class="painel" aria-labelledby="titulo-gta-vi">
+ <div class="pagina-jogo"><button class="voltar-jogos" popovertarget="jogo-gta-vi" popovertargetaction="hide">← Voltar aos jogos</button>
+ <header class="capa-jogo gta"><h2 id="titulo-gta-vi">GTA VI</h2></header>
+ <h3>Notícias do jogo</h3><input type="search" aria-label="Buscar notícias de GTA VI" placeholder="Buscar neste jogo...">
+ <div class="noticias-jogo"><article data-publicante="redacao"><small>GameZone Redação</small><h3>GTA VI pode esconder mais do que parece</h3><p>Jogadores investigam pistas nos cenários de Vice City. A redação reuniu os detalhes na matéria completa.</p><details><summary>Ler matéria completa</summary><p>
+                        Ninguém esperava por essa. Novas informações reacenderam as especulações sobre GTA VI.
+                        A comunidade encontrou detalhes que podem indicar mudanças importantes no mundo aberto,
+                        nos NPCs e na forma como os acontecimentos continuam mesmo longe do jogador.
+                    </p>
+
+                    <div class="noticia-citacao">
+                        <p>"Se confirmado, pode ser uma das maiores evoluções da série."</p>
+                    </div>
+
+                    <p>
+                        Entre os pontos levantados, destaca-se um sistema de rotina mais elaborado para
+                        personagens secundários, capaz de reagir a decisões tomadas em missões anteriores.
+                        Fãs apontam que isso se conecta a rumores antigos sobre um mapa vivo, onde o tempo
+                        e os eventos seguem avançando independente da presença do jogador.
+                    </p>
+
+                    <h2>O que se sabe até agora</h2>
+                    <p>
+                        A Rockstar ainda não confirmou oficialmente nenhum dos detalhes citados pela
+                        comunidade. Ainda assim, o histórico da desenvolvedora com GTA V e Red Dead
+                        Redemption 2 alimenta a expectativa de que o próximo título eleve ainda mais
+                        o padrão de simulação de mundo aberto.
+                    </p>
+                </details></article><article data-publicante="gta-brasil"><small>GTA Brasil</small><h3>Vice City ganha novos contornos</h3><p>Os trechos divulgados mostram avenidas à beira-mar, praias movimentadas e áreas alagadas além do centro urbano.</p></article></div><p class="mensagem" role="status"></p></div></section>
+<section popover id="jogo-hogwarts-legacy" class="painel" aria-labelledby="titulo-hogwarts-legacy">
+ <div class="pagina-jogo"><button class="voltar-jogos" popovertarget="jogo-hogwarts-legacy" popovertargetaction="hide">← Voltar aos jogos</button>
+ <header class="capa-jogo hogwarts"><h2 id="titulo-hogwarts-legacy">Hogwarts Legacy</h2></header>
+ <h3>Notícias do jogo</h3><input type="search" aria-label="Buscar notícias de Hogwarts Legacy" placeholder="Buscar neste jogo...">
+ <div class="noticias-jogo"><article data-publicante="mundo-rpg"><small>Mundo RPG</small><h3>Hogsmeade amplia a jornada fora do castelo</h3><p>Lojas e missões de moradores dão aos alunos motivos para voltar à vila entre uma aula e outra.</p></article><article data-publicante="redacao"><small>GameZone Redação</small><h3>Sala Precisa reúne cultivo e preparo de poções</h3><p>O espaço personalizável permite preparar recursos para os desafios espalhados pelas Terras Altas.</p></article></div><p class="mensagem" role="status"></p></div></section>
+<section popover id="jogo-minecraft" class="painel" aria-labelledby="titulo-minecraft">
+ <div class="pagina-jogo"><button class="voltar-jogos" popovertarget="jogo-minecraft" popovertargetaction="hide">← Voltar aos jogos</button>
+ <header class="capa-jogo minecraft"><h2 id="titulo-minecraft">Minecraft</h2></header>
+ <h3>Notícias do jogo</h3><input type="search" aria-label="Buscar notícias de Minecraft" placeholder="Buscar neste jogo...">
+ <div class="noticias-jogo"><article data-publicante="minecraftbr"><small>Minecraft Brasil</small><h3>Câmaras de desafios levam a exploração ao subsolo</h3><p>As salas de cobre e tufo combinam geradores de inimigos e cofres de recompensa.</p></article><article data-publicante="redacao"><small>GameZone Redação</small><h3>O artesão automatiza receitas com redstone</h3><p>O bloco permite escolher os espaços usados em uma receita e produzir itens com um pulso de redstone.</p></article></div><p class="mensagem" role="status"></p></div></section>
+<section popover id="jogo-valorant" class="painel" aria-labelledby="titulo-valorant">
+ <div class="pagina-jogo"><button class="voltar-jogos" popovertarget="jogo-valorant" popovertargetaction="hide">← Voltar aos jogos</button>
+ <header class="capa-jogo valorant"><h2 id="titulo-valorant">Valorant</h2></header>
+ <h3>Notícias do jogo</h3><input type="search" aria-label="Buscar notícias de Valorant" placeholder="Buscar neste jogo...">
+ <div class="noticias-jogo"><article data-publicante="redacao"><small>GameZone Redação</small><h3>Premier organiza a disputa entre equipes</h3><p>O modo competitivo reúne elencos fixos em partidas de grupo que dão acesso aos playoffs.</p></article></div><p class="mensagem" role="status"></p></div></section>
+<section popover id="jogo-elden-ring" class="painel" aria-labelledby="titulo-elden-ring">
+ <div class="pagina-jogo"><button class="voltar-jogos" popovertarget="jogo-elden-ring" popovertargetaction="hide">← Voltar aos jogos</button>
+ <header class="capa-jogo elden"><h2 id="titulo-elden-ring">Elden Ring</h2></header>
+ <h3>Notícias do jogo</h3><input type="search" aria-label="Buscar notícias de Elden Ring" placeholder="Buscar neste jogo...">
+ <div class="noticias-jogo"><article data-publicante="mundo-rpg"><small>Mundo RPG</small><h3>Shadow of the Erdtree leva a jornada ao Reino das Sombras</h3><p>A expansão apresenta uma região conectada por fortalezas e caminhos subterrâneos, com chefes e armas próprios.</p></article></div><p class="mensagem" role="status"></p></div></section>
+<section popover id="jogo-the-last-of-us" class="painel" aria-labelledby="titulo-the-last-of-us">
+ <div class="pagina-jogo"><button class="voltar-jogos" popovertarget="jogo-the-last-of-us" popovertargetaction="hide">← Voltar aos jogos</button>
+ <header class="capa-jogo last"><h2 id="titulo-the-last-of-us">The Last of Us</h2></header>
+ <h3>Notícias do jogo</h3><input type="search" aria-label="Buscar notícias de The Last of Us" placeholder="Buscar neste jogo...">
+ <div class="noticias-jogo"><article data-publicante="redacao"><small>GameZone Redação</small><h3>Part I recria a viagem de Joel e Ellie</h3><p>A reconstrução da primeira aventura atualiza cenários e animações e inclui Left Behind, capítulo centrado em Ellie.</p></article></div><p class="mensagem" role="status"></p></div></section>
+    <script src="../scripts/explorar.js"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,7 +16,7 @@
                 <a href="index.html">Início</a>
                 <a href="explorar.html">Explorar</a>
                 <a href="noticias.html">Notícias</a>
-                <a href="comunidades.html">Comunidade</a>
+                <a href="comunidade.html">Comunidade</a>
             </nav>
             <div class="pesquisa">
                 <span>⌕</span>
@@ -32,20 +32,18 @@
     <main class="perfil-pagina">
         <!-- CARTAO PRINCIPAL DO PERFIL -->
         <section class="perfil-card">
-            <div class="perfil-capa">
-
-            </div>
+            <div class="perfil-capa"></div>
             <div class="perfil-foto-grande">
-                <img class="perfil-foto" src="/catolica/assets/peep(2).svg" alt="Foto de perfil" >
+                <img class="perfil-foto" src="../assets/peep(2).svg" alt="Foto de Silvano da Silva">
             </div>
 
             <div class="perfil-informacoes">
-                <h1>Silvano da Silva</h1>
+                <h1 id="nomePerfil">Silvano da Silva</h1>
                 <p class="perfil-usuario">@silvano.silva</p>
-                <p class="perfil-biografia">Maior viciado no mundo dos games.</p>
+                <p class="perfil-biografia" id="bioPerfil">Maior viciado no mundo dos games.</p>
             </div>
 
-            <button type="button" class="botao-editar">Editar perfil</button>
+            <button type="button" class="botao-editar" onclick="abrirEdicaoPerfil()">Editar perfil</button>
 
             <div class="perfil-numeros">
                 <div><strong>12</strong> <span>Publicações</span></div>
@@ -54,15 +52,31 @@
             </div>
         </section>
 
+        <section class="perfil-formulario-edicao perfil-card-lateral" id="formularioEdicao" style="display:none;">
+            <h2>Editar perfil</h2>
+            <label>Nome
+                <input type="text" id="novoNomePerfil" value="Silvano da Silva">
+            </label>
+            <label>Biografia
+                <textarea id="novaBioPerfil">Maior viciado no mundo dos games.</textarea>
+            </label>
+            <div class="perfil-botoes-edicao">
+                <button type="button" onclick="salvarEdicaoPerfil()">Salvar alterações</button>
+                <button type="button" onclick="cancelarEdicaoPerfil()">Cancelar</button>
+            </div>
+            <p id="mensagemEdicaoPerfil"></p>
+        </section>
+
         <!-- COLUNA DE PUBLICACOES E COLUNA LATERAL -->
         <div class="perfil-colunas">
             <section class="perfil-publicacoes" id="publicacoes">
                 <div class="perfil-abas">
-                    <span class="aba-ativa">Publicações</span>
-                    <span>Comentários</span>
-                    <span>Salvos</span>
+                    <span id="abaPublicacoes" class="aba-ativa" onclick="abrirAbaPerfil('publicacoes')">Publicações</span>
+                    <span id="abaComentarios" onclick="abrirAbaPerfil('comentarios')">Comentários</span>
+                    <span id="abaSalvos" onclick="abrirAbaPerfil('salvos')">Salvos</span>
                 </div>
 
+                <div id="conteudoPublicacoes">
                 <div class="perfil-titulos">
                     <h2>Publicações recentes</h2>
                     <span>Conteúdos publicados por você</span>
@@ -71,9 +85,7 @@
                 <!-- PUBLICACAO 1 -->
                 <article class="perfil-post">
                     <div class="perfil-post-cabecalho">
-                        <span class="perfil-foto-pequena">
-                            <img src="" alt="">
-                        </span>
+                        <span class="perfil-foto-pequena"></span>
                         <div>
                             <strong>Silvano da Silva</strong>
                             <p>@silvano.silva • 2h</p>
@@ -84,7 +96,7 @@
                         deixaram a comunidade ainda mais curiosa.
                     </p>
                     <p class="perfil-post-rodape">GRANDES LANÇAMENTOS &nbsp; • &nbsp; 18 curtidas &nbsp; • &nbsp; 6 comentários</p>
-                    <div class="perfil-post-imagem imagem-gta" title="Imagem de GTA VI"></div>
+                    <div class="perfil-post-imagem imagem-gta" title="Imagem de GTA VI" style="background-image: url('../assets/noticia-gta.png')"></div>
                 </article>
 
                 <!-- PUBLICACAO 2 -->
@@ -101,7 +113,7 @@
                         evoluir sem perder tempo nas primeiras horas.
                     </p>
                     <p class="perfil-post-rodape">GUIAS &nbsp; • &nbsp; 54 curtidas &nbsp; • &nbsp; 12 comentários</p>
-                    <div class="perfil-post-imagem imagem-hogwarts" title="Imagem de Hogwarts Legacy"></div>
+                    <div class="perfil-post-imagem imagem-hogwarts" title="Imagem de Hogwarts Legacy" style="background-image: url('../assets/noticia-hog.png')"></div>
                 </article>
 
                 <!-- PUBLICACAO 3 -->
@@ -118,8 +130,55 @@
                         lista com as recomendações da comunidade.
                     </p>
                     <p class="perfil-post-rodape">COMUNIDADE &nbsp; • &nbsp; 150 curtidas &nbsp; • &nbsp; 123 comentários</p>
-                    <div class="perfil-post-imagem imagem-comunidade" title="Imagem da comunidade gamer"></div>
+                    <div class="perfil-post-imagem imagem-comunidade" title="Imagem da comunidade gamer" style="background-image: url('../assets/valorant.png')"></div>
                 </article>
+                </div>
+
+                <div id="conteudoComentarios" style="display:none;">
+                    <div class="perfil-titulos">
+                        <h2>Comentários recentes</h2>
+                        <span>Interações feitas por você</span>
+                    </div>
+                    <article class="perfil-post">
+                        <div class="perfil-post-cabecalho">
+                            <span class="perfil-foto-pequena"></span>
+                            <div><strong>Você comentou em GTA VI</strong><p>@silvano.silva • ontem</p></div>
+                        </div>
+                        <p class="perfil-post-texto">Estou muito curioso para descobrir como será a exploração do mapa.</p>
+                        <p class="perfil-post-rodape">GTA VI • Comentário recente</p>
+                    </article>
+                    <article class="perfil-post">
+                        <div class="perfil-post-cabecalho">
+                            <span class="perfil-foto-pequena"></span>
+                            <div><strong>Você comentou em Hogwarts Legacy</strong><p>@silvano.silva • há 2 dias</p></div>
+                        </div>
+                        <p class="perfil-post-texto">As possibilidades de exploração desse jogo são incríveis!</p>
+                        <p class="perfil-post-rodape">HOGWARTS LEGACY • Comentário</p>
+                    </article>
+                </div>
+
+                <div id="conteudoSalvos" style="display:none;">
+                    <div class="perfil-titulos">
+                        <h2>Conteúdos salvos</h2>
+                        <span>Publicações guardadas por você</span>
+                    </div>
+                    <article class="perfil-post">
+                        <div class="perfil-post-cabecalho">
+                            <span class="perfil-foto-pequena"></span>
+                            <div><strong>Guia completo de GTA VI</strong><p>GameZone • Salvo recentemente</p></div>
+                        </div>
+                        <p class="perfil-post-texto">Informações e novidades para acompanhar o lançamento.</p>
+                        <p class="perfil-post-rodape">GUIAS • Item salvo</p>
+                    </article>
+                    <article class="perfil-post">
+                        <div class="perfil-post-cabecalho">
+                            <span class="perfil-foto-pequena"></span>
+                            <div><strong>Dicas para Hogwarts Legacy</strong><p>GameZone • Salvo há 2 dias</p></div>
+                        </div>
+                        <p class="perfil-post-texto">Dicas para evoluir e explorar o mundo do jogo.</p>
+                        <p class="perfil-post-rodape">JOGOS • Item salvo</p>
+                    </article>
+                </div>
             </section>
 
             <!-- CARDS DO LADO DIREITO -->
@@ -136,14 +195,14 @@
                 <section class="perfil-card-lateral jogos-favoritos">
                     <h2>Jogos Favoritos</h2>
                     <div class="perfil-jogo">
-                        <div class="foto-jogo foto-gta"></div>
+                        <div class="foto-jogo foto-gta" style="background-image: url('../assets/noticia-gta.png')"></div>
                         <div>
                             <strong>GTA VI</strong>
                             <span>Grandes lançamentos</span>
                         </div>
                     </div>
                     <div class="perfil-jogo">
-                        <div class="foto-jogo foto-hogwarts"></div>
+                        <div class="foto-jogo foto-hogwarts" style="background-image: url('../assets/noticia-hog.png')"></div>
                         <div>
                             <strong>Hogwarts Legacy</strong>
                             <span>RPG</span>
@@ -160,5 +219,6 @@
             </aside>
         </div>
     </main>
+    <script src="../scripts/perfil.js"></script>
 </body>
 </html>

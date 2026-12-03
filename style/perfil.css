@@ -652,3 +652,124 @@ body { background-color: #11111B; color: #ECEDF8; }
     .perfil-colunas { flex-direction: column; }
     .perfil-publicacoes, .perfil-lateral { width: 100%; }
 }
+
+
+/* ==================================================== */
+/* AJUSTES RESPONSIVOS - GAMEZONE / PERFIL              */
+/* Mantém o visual desktop e adapta tablets e celulares */
+/* ==================================================== */
+
+@media (min-width: 1021px) and (max-width: 1280px) {
+    .container {
+        width: calc(100% - 32px);
+        gap: 12px;
+    }
+
+    .logo { margin-right: 16px; }
+    .menu { gap: 16px; }
+    .pesquisa {
+        width: auto;
+        min-width: 140px;
+        flex: 1;
+        margin-left: 12px;
+    }
+    .btn-publicar { margin-left: 12px; flex-shrink: 0; }
+    .perfil { flex-shrink: 0; }
+}
+
+@media (max-width: 1020px) {
+    .header, .container { height: auto; min-height: 80px; }
+    .container {
+        width: calc(100% - 32px);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px 0;
+    }
+    .logo { margin-right: auto; }
+    .menu {
+        order: 3;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    .pesquisa {
+        flex: 1;
+        min-width: 0;
+        width: auto;
+        margin-left: 0;
+    }
+    .btn-publicar { margin-left: 0; flex-shrink: 0; }
+    .perfil { margin-left: 0; flex-shrink: 0; }
+    .perfil-pagina { width: 100%; max-width: calc(100% - 32px); }
+    .perfil-publicacoes, .perfil-lateral { min-width: 0; }
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: calc(100% - 24px);
+        gap: 10px;
+    }
+    .logo { font-size: 23px; margin-right: auto; }
+    .btn-publicar {
+        width: auto;
+        min-width: 90px;
+        padding: 0 12px;
+        font-size: 13px;
+    }
+    .perfil { width: 36px; height: 36px; }
+    .pesquisa {
+        order: 2;
+        flex: 1 1 100%;
+        width: 100%;
+        height: 42px;
+        margin: 0;
+    }
+    .menu {
+        order: 3;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 18px;
+        overflow-x: auto;
+        padding-bottom: 6px;
+    }
+    .menu a { white-space: nowrap; }
+
+    .perfil-pagina { max-width: calc(100% - 24px); margin-top: 28px; }
+    .perfil-colunas { padding: 0; }
+    .perfil-card { height: auto; min-height: 324px; padding-bottom: 64px; }
+    .perfil-informacoes { margin-right: 16px; overflow-wrap: break-word; }
+    .perfil-numeros {
+        height: auto;
+        min-height: 45px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 12px;
+        padding: 8px 0;
+    }
+    .perfil-abas {
+        height: auto;
+        flex-wrap: nowrap;
+        gap: 20px;
+        overflow-x: auto;
+        padding-bottom: 2px;
+    }
+    .perfil-abas span { white-space: nowrap; cursor: pointer; }
+    .perfil-post { height: auto; min-height: 170px; padding-bottom: 44px; }
+    .perfil-post-texto { overflow-wrap: break-word; }
+    .perfil-sobre-dados { flex-wrap: wrap; gap: 10px; }
+    .perfil-card-lateral { min-height: 0; }
+    .perfil-formulario-edicao input,
+    .perfil-formulario-edicao textarea { width: 100%; max-width: 100%; }
+}
+
+@media (max-width: 380px) {
+    .logo { font-size: 21px; }
+    .btn-publicar { min-width: 80px; padding: 0 8px; }
+    .perfil-post-imagem { width: 92px; height: 75px; }
+    .perfil-post-texto { padding-right: 102px; }
+    .perfil-post-cabecalho strong { overflow-wrap: break-word; }
+    .perfil-numeros { gap: 5px 10px; }
+}
